@@ -1,0 +1,11 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_hammer01_ep_2000_rew_1309.3832.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_hammer01/2025-09-08_21-53-20/nn/last_xarm_push_ik_rel_newisaaclab_com_hammer01_ep_2000_rew_1309.3832.pth
+Model Config: domain_randomization
+Hammer Initial Yaw Angle: 225.0°
+Timestamp: 2025-09-09 19:21:02.930715
+Success: True
+Duration: 60.80s
+Final Position Error: 0.0133m
+Final Orientation Error: 9.17°
+Notes:
+hammer

@@ -1,0 +1,1 @@
+Episode 19: Success=0 (POS_ERROR>3.0cm), PosError=0.3815m, OrientError=39.3deg, Steps=340, Duration=34.19s, InitialYaw=270.000rad(15469.9deg)

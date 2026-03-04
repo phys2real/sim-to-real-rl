@@ -1,0 +1,15 @@
+# newmtl Red_Sandpaper
+# Ka 1.00000000 1.00000000 1.00000000
+# Kd 1.00000000 1.00000000 1.00000000
+# Ks 0.00000000 0.00000000 0.00000000
+# Ns 1.00000000
+# d  0.00000000
+# map_Kd redsandpaper.png
+
+newmtl Red_Sandpaper
+Ka 0.9000 0.1000 0.1000  # Ambient color (softened red)
+Kd 0.9000 0.1000 0.1000  # Diffuse color (softened red)
+Ks 0.0000 0.0000 0.0000  # Specular color (no highlights)
+Tf 0.9000 0.1000 0.1000  # Transmission filter (softened red, fully opaque)
+d 1                       # Fully opaque
+Ns 0                      # No specular highlights

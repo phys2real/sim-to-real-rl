@@ -1,0 +1,1 @@
+Episode 7: Success=0 (POS_ERROR>3.0cm), PosError=0.5476m, OrientError=70.8deg, Steps=156, Duration=15.65s, InitialYaw=90.000rad(5156.6deg)

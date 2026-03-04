@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower_ep_600_rew_16520.467.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower/2025-08-17_18-14-01/nn/last_xarm_push_ik_rel_newisaaclab_com_slower_ep_600_rew_16520.467.pth
+Timestamp: 2025-08-17 20:28:47.537611
+Success: False
+Duration: 34.39s
+Final Position Error: 0.0678m
+Final Orientation Error: 0.18°
+Notes:
+RMA with tblock, weight at bottom. hardcoded the com to be -0.01m to see if improves policy perf

@@ -1,0 +1,13 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_to0y_ep_850_rew_5724.494.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5/2025-09-01_00-28-30/nn/last_xarm_push_ik_rel_newisaaclab_com_to0y_ep_850_rew_5724.494.pth
+Model Config: rma_phase2_ensemble
+T-Block Initial Yaw Angle: 0.0°
+COM Value (theta_vlm): -0.1800
+VLM Uncertainty (sigma_vlm): 0.1600
+Timestamp: 2025-09-03 22:41:57.421605
+Success: False
+Duration: 50.26s
+Final Position Error: 0.0345m
+Final Orientation Error: 1.55°
+Notes:
+weight at bottom

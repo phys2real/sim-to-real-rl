@@ -1,0 +1,7 @@
+Policy: last_xarm_push_ik_rel_conditional_physics7_scale10cm_ep_1500_rew_403.5914.pth
+Timestamp: 2025-04-12 14:50:14.961680
+Success: True
+Duration: 25.18s
+Final Error: 0.0195m
+Notes:
+DR + FC [0.3, 0.3], plastic bag wrap and plastic picnic tablecloth

@@ -1,0 +1,1 @@
+Episode 16: Success=0 (MANUAL_FAILURE), PosError=0.0357m, OrientError=9.4deg, Steps=427, Duration=42.99s, InitialYaw=270.000rad(15469.9deg)

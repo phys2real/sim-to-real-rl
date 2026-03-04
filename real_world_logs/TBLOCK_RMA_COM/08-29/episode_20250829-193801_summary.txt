@@ -1,0 +1,8 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_ensemble_ep_1850_rew_5602.7197.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_ensemble/2025-08-28_23-17-40/nn/last_xarm_push_ik_rel_newisaaclab_com_ensemble_ep_1850_rew_5602.7197.pth
+Timestamp: 2025-08-29 19:38:01.525603
+Success: False
+Duration: 45.89s
+Final Position Error: 0.0312m
+Final Orientation Error: 0.39°
+Notes:

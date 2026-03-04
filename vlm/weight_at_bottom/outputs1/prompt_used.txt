@@ -1,0 +1,10 @@
+Here is an image of my object. 
+The object's bottom edge is -1, the object's top edge is +1, and the object's midpoint is 0 on the up-down axis.
+Based on the shape, volume distribution, and apparent materials in the image, 
+please estimate the overall center of mass position along this axis. 
+Use the visual evidence to infer relative contributions. 
+Give me a single numerical COM estimate along with an uncertainty estimate (sigma) and explain your reasoning.
+
+Please end your response with:
+COM: [your estimate]
+SIGMA: [your uncertainty]

@@ -1,0 +1,40 @@
+GPT CENTER OF MASS ESTIMATION - AGGREGATE ANALYSIS
+================================================
+
+EXPERIMENT SETUP:
+- Model: gpt-5
+- Total Images: 1
+- Queries per Image: 5
+- Total Individual Estimates: 25
+- Total Sigma Estimates: 25
+
+INDIVIDUAL IMAGE RESULTS:
+- imgs00.jpg: COM = -0.344 ± 0.122
+
+AGGREGATE STATISTICS (ALL INDIVIDUAL ESTIMATES):
+- Overall Mean COM: -0.180
+- Overall Std COM: 0.163
+- Overall Mean Sigma: 0.177
+- Overall Std Sigma: 0.023
+
+UNCERTAINTY DECOMPOSITION:
+- Aleatoric Uncertainty (σ_aleatoric): 0.177
+- Epistemic Uncertainty (σ_epistemic): 0.163  
+- Total Combined Uncertainty (σ_total): 0.241
+
+PER-IMAGE STATISTICS (FOR COMPARISON):
+- Mean of image means: -0.344
+- Std of image means: nan
+- Average within-image std: 0.122
+
+INTERPRETATION:
+- True aggregate COM = -0.180 ± 0.163
+- GPT reports uncertainty = 0.177 ± 0.023
+- GPT uncertainty well-calibrated 
+  (actual std 0.163 vs reported 0.177)
+
+SUMMARY STATISTICS:
+- Aggregate Mean: -0.1804
+- Aggregate Std: 0.1631 
+- GPT Mean Uncertainty: 0.1768
+- GPT Uncertainty Std: 0.0230

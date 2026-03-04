@@ -1,0 +1,13 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_hammer01_ep_3850_rew_1756.6598.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_hammer01/2025-09-09_13-37-30/nn/last_xarm_push_ik_rel_newisaaclab_com_hammer01_ep_3850_rew_1756.6598.pth
+Model Config: rma_phase2_ensemble
+Hammer Initial Yaw Angle: 0.0°
+COM Value (theta_vlm): 0.8900
+VLM Uncertainty (sigma_vlm): 0.1200
+Timestamp: 2025-09-09 23:24:13.417468
+Success: True
+Duration: 33.60s
+Final Position Error: 0.0127m
+Final Orientation Error: 2.11°
+Notes:
+hammer

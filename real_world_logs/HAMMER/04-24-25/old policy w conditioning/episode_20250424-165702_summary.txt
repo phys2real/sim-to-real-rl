@@ -1,0 +1,8 @@
+Policy: last_xarm_push_ik_rel_hammer02_ep_2000_rew_1240.6089.pth
+Timestamp: 2025-04-24 16:57:02.451197
+Success: False
+Duration: 85.33s
+Final Position Error: 0.2949m
+Final Orientation Error: 170.14°
+Notes:
+DR with CoM at 0.09, hammer

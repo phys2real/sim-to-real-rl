@@ -1,0 +1,22 @@
+{
+  "timestamp": "2025-09-03T16:55:14",
+  "image": "images/img04.jpg",
+  "model": "gpt-5-chat-latest",
+  "prompt": "\nHere is an image of my object. \nThe object's left edge is -1, the right edge is +1, and the midpoint is 0 along the left-right axis. \n\nEstimate where the center of mass (COM) lies along this axis using only visual information. \n\nConsider how the geometry and the **distribution of material volume** along this axis influence the COM. \nFocus on how much material is present at different positions along the axis, not just where the edges are. \n\nExplain your reasoning and include uncertainty in your interpretation. \nReturn a numerical COM estimate and an uncertainty value (sigma). \n\nEnd with exactly this format:\nCOM: <estimate between -1 and +1>\nSIGMA: <uncertainty>\n",
+  "N": 3,
+  "estimates_com": [
+    0.28,
+    0.35,
+    0.2
+  ],
+  "estimates_sigma_reported": [
+    0.1,
+    0.1,
+    0.15
+  ],
+  "mean": 0.27666666666666667,
+  "std": 0.07505553499465133,
+  "sigma_mean": 0.11666666666666665,
+  "sigma_std": 0.02886751345948128,
+  "runs_count": 3
+}

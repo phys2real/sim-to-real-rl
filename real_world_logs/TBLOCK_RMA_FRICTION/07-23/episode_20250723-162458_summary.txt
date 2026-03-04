@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_rma_onefrictionval_ep_3000_rew__667.7587_.pth
+Full policy path: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/xarm_push_ik_rel_rma_onefrictionval/2025-07-23_14-36-38/nn/last_xarm_push_ik_rel_rma_onefrictionval_ep_3000_rew__667.7587_.pth
+Timestamp: 2025-07-23 16:24:58.648014
+Success: False
+Duration: 19.42s
+Final Position Error: 0.1593m
+Final Orientation Error: 0.66°
+Notes:
+RMA with tblock, plastic only, one z value -- this is training with history encoder as input to policy, all motions

@@ -1,0 +1,1 @@
+timestamp,episode_time,obj_x,obj_y,obj_z,obj_qw,obj_qx,obj_qy,obj_qz,target_x,target_y,target_z,target_qw,target_qx,target_qy,target_qz,ee_x,ee_y,ee_z,action_x,action_y,obs_t,obs_t-1,obs_t-2,obs_t-3,obs_t-4,obs_t-5,theta_vlm,z_1,z_2,z_3,z_4

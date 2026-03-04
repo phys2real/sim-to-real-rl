@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2025-09-03T17:19:31",
+    "image": "images_red/img00.jpg",
+    "model": "gpt-5",
+    "N": 3,
+    "valid_count": 3,
+    "mean": 0.4533333333333333,
+    "std": 0.13012814197295422,
+    "sigma_mean": 0.13,
+    "sigma_std": 0.017320508075688773
+  }
+]

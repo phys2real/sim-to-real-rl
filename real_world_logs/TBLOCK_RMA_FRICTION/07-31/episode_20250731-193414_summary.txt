@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_rma_smallactionscale_ep_2700_rew_1399.9447.pth
+Full policy path: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/xarm_push_ik_rel_rma_smallactionscale/2025-07-31_08-26-51/nn/last_xarm_push_ik_rel_rma_smallactionscale_ep_2700_rew_1399.9447.pth
+Timestamp: 2025-07-31 19:34:14.323807
+Success: False
+Duration: 53.59s
+Final Position Error: 0.1115m
+Final Orientation Error: 3.54°
+Notes:
+RMA with tblock, plastic only, four z values

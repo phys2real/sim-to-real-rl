@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_rma_ep_3000_rew__1569.7719_.pth
+Full policy path: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/xarm_push_ik_rel_rma/2025-07-06_15-37-28/nn/last_xarm_push_ik_rel_rma_ep_3000_rew__1569.7719_.pth
+Timestamp: 2025-07-07 12:57:44.388862
+Success: True
+Duration: 32.61s
+Final Position Error: 0.0016m
+Final Orientation Error: 5.26°
+Notes:
+RMA with tblock, plastic

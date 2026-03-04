@@ -1,0 +1,1 @@
+Episode 6: Success=0 (POS_ERROR>3.0cm), PosError=0.1778m, OrientError=67.5deg, Steps=456, Duration=45.91s, InitialYaw=45.000rad(2578.3deg)

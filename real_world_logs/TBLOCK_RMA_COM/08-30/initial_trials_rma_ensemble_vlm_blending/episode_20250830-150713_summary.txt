@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower4_ep_1450_rew_5690.2173.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower4/2025-08-29_22-54-59/nn/last_xarm_push_ik_rel_newisaaclab_com_slower4_ep_1450_rew_5690.2173.pth
+Timestamp: 2025-08-30 15:07:13.148445
+Success: False
+Duration: 54.16s
+Final Position Error: 0.0405m
+Final Orientation Error: 3.59°
+Notes:
+RMA ensemble w VLM blending, weight at top, com_value = 0.06059 * 10, sigma=0.1

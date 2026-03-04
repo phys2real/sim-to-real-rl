@@ -1,0 +1,1 @@
+Episode 12: Success=0 (MANUAL_FAILURE), PosError=0.4186m, OrientError=124.9deg, Steps=151, Duration=15.13s, InitialYaw=135.000rad(7734.9deg)

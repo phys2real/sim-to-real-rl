@@ -1,0 +1,1 @@
+Episode 17: Success=0 (POS_ERROR>3.0cm), PosError=0.0774m, OrientError=58.9deg, Steps=502, Duration=50.55s, InitialYaw=270.000rad(15469.9deg)

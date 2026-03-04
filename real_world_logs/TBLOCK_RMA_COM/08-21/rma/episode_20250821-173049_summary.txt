@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower1_ep_2350_rew_7584.616.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower1/2025-08-21_13-29-58/nn/last_xarm_push_ik_rel_newisaaclab_com_slower1_ep_2350_rew_7584.616.pth
+Timestamp: 2025-08-21 17:30:49.449612
+Success: True
+Duration: 27.72s
+Final Position Error: 0.0216m
+Final Orientation Error: 0.32°
+Notes:
+RMA with tblock, weight at top, less close to top tho closer to center, 3.5cm from top

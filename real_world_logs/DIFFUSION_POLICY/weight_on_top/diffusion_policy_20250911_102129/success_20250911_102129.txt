@@ -1,0 +1,1 @@
+Episode 14: Success=0 (MANUAL_FAILURE), PosError=0.5569m, OrientError=168.5deg, Steps=80, Duration=7.98s, InitialYaw=180.000rad(10313.2deg)

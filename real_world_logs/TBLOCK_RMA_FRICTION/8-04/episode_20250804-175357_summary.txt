@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_rma_reachtargetinsim_ep_3000_rew__2801.247_.pth
+Full policy path: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/xarm_push_ik_rel_rma_reachtargetinsim/2025-08-03_17-05-14/nn/last_xarm_push_ik_rel_rma_reachtargetinsim_ep_3000_rew__2801.247_.pth
+Timestamp: 2025-08-04 17:53:57.543384
+Success: False
+Duration: 28.83s
+Final Position Error: 0.1850m
+Final Orientation Error: 39.91°
+Notes:
+RMA with tblock, sandpaper, scale of 0.3, decimation of 50, episode length of 30, horizon length of 64, sigma of 0.3

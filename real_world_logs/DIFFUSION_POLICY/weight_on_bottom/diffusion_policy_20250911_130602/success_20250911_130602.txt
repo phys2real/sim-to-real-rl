@@ -1,0 +1,2 @@
+Episode 15: Success=0 (POS_ERROR>3.0cm), PosError=0.3983m, OrientError=129.9deg, Steps=27, Duration=2.63s, InitialYaw=225.000rad(12891.6deg)
+IGNORE

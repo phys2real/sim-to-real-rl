@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_rma_onefrictionval_ep_3000_rew__688.0327_.pth
+Full policy path: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/xarm_push_ik_rel_rma_onefrictionval/2025-07-23_11-40-40/nn/last_xarm_push_ik_rel_rma_onefrictionval_ep_3000_rew__688.0327_.pth
+Timestamp: 2025-07-23 15:20:08.915372
+Success: False
+Duration: 16.35s
+Final Position Error: 0.2055m
+Final Orientation Error: 12.06°
+Notes:
+RMA with tblock, sandpaper only, straight friction pred

@@ -1,0 +1,2 @@
+timestamp,image,model,N,valid_count,mean,std,sigma_mean,sigma_std
+2025-09-03T17:35:40,images_red/img00.jpg,gpt-5,3,3,0.32,0.0916515138991168,0.13,0.017320508075688773

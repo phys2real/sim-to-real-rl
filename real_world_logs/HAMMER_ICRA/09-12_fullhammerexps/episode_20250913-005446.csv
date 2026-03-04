@@ -1,0 +1,4 @@
+timestamp,episode_time,obj_x,obj_y,obj_z,obj_qw,obj_qx,obj_qy,obj_qz,target_x,target_y,target_z,target_qw,target_qx,target_qy,target_qz,ee_x,ee_y,ee_z,action_x,action_y,obs_t,obs_t-1,obs_t-2,obs_t-3,obs_t-4,obs_t-5,obs_t-6,obs_t-7,obs_t-8,obs_t-9,obs_t-10,theta_vlm,sigma_vlm,theta_ens,sigma_ens,z_1
+1757750087.4306886,1.282731533050537,0.30086,0.20066,0.04,0.92362,0.0,0.0,-0.38332,0.3,-0.2,0.04,0.9239,0.0,0.0,0.3827,0.35,-0.05,0.21,1.0,-1.0,"[ 0.30086  0.20066  0.04     0.92362  0.       0.      -0.38332  0.3
+ -0.2      0.04     0.9239   0.       0.       0.3827   1.      -1.
+  0.35    -0.05     0.     ]",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

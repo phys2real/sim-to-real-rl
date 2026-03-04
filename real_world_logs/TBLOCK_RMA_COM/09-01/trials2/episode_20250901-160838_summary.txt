@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_to0y_ep_850_rew_5724.494.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5/2025-09-01_00-28-30/nn/last_xarm_push_ik_rel_newisaaclab_com_to0y_ep_850_rew_5724.494.pth
+Timestamp: 2025-09-01 16:08:38.053656
+Success: True
+Duration: 37.64s
+Final Position Error: 0.0258m
+Final Orientation Error: 0.60°
+Notes:
+RMA ensemble w VLM blending, weight at top, block at 0deg, com and sigma from chatgpt: com_value = 0.52, sigma=0.09

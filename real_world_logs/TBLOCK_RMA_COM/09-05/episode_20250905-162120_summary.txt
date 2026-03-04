@@ -1,0 +1,12 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_600_rew_19533.338.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5/2025-08-31_00-21-26/nn/last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_600_rew_19533.338.pth
+Model Config: rma_phase1
+T-Block Initial Yaw Angle: 45.0°
+COM Value (theta_vlm): -0.0714
+Timestamp: 2025-09-05 16:21:20.237621
+Success: True
+Duration: 31.19s
+Final Position Error: 0.0191m
+Final Orientation Error: 1.41°
+Notes:
+weight at bottom but before mocap (6.5cm BELOW center)

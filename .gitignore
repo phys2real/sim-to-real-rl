@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+
+# Logs
+logs/
+
+# Weights & Biases
+wandb/
+
+# Media (prevent large files)
+*.mp4
+*.gif
+
+# Model checkpoints
+*.pt
+*.onnx
+*.pkl
+
+# IDE
+.vscode/
+.idea/

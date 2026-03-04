@@ -1,0 +1,57 @@
+[
+  {
+    "timestamp": "2025-09-03T20:38:20",
+    "image": "weight_at_bottom_images/images/img00.jpg",
+    "model": "gpt-5",
+    "N": 5,
+    "valid_count": 5,
+    "mean": 0.003999999999999998,
+    "std": 0.2026820169625317,
+    "sigma_mean": 0.19,
+    "sigma_std": 0.022360679774997907
+  },
+  {
+    "timestamp": "2025-09-03T20:40:42",
+    "image": "weight_at_bottom_images/images/img01.jpg",
+    "model": "gpt-5",
+    "N": 5,
+    "valid_count": 5,
+    "mean": -0.02799999999999999,
+    "std": 0.1699117417955569,
+    "sigma_mean": 0.162,
+    "sigma_std": 0.030331501776206207
+  },
+  {
+    "timestamp": "2025-09-03T20:43:28",
+    "image": "weight_at_bottom_images/images/img02.jpg",
+    "model": "gpt-5",
+    "N": 5,
+    "valid_count": 5,
+    "mean": -0.23399999999999999,
+    "std": 0.11216059914247961,
+    "sigma_mean": 0.18200000000000002,
+    "sigma_std": 0.020493901531919205
+  },
+  {
+    "timestamp": "2025-09-03T20:46:57",
+    "image": "weight_at_bottom_images/images/img03.jpg",
+    "model": "gpt-5",
+    "N": 5,
+    "valid_count": 5,
+    "mean": -0.10200000000000001,
+    "std": 0.13791301606447448,
+    "sigma_mean": 0.17200000000000001,
+    "sigma_std": 0.021679483388678804
+  },
+  {
+    "timestamp": "2025-09-03T20:49:18",
+    "image": "weight_at_bottom_images/images/img04.jpg",
+    "model": "gpt-5",
+    "N": 5,
+    "valid_count": 5,
+    "mean": -0.194,
+    "std": 0.10188228501560023,
+    "sigma_mean": 0.176,
+    "sigma_std": 0.025099800796022274
+  }
+]

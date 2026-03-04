@@ -1,0 +1,15 @@
+
+Here is an image of my object. 
+The object's left edge is -1, the right edge is +1, and the midpoint is 0 along the left-right axis. 
+
+Estimate where the center of mass (COM) lies along this axis using only visual information. 
+
+Consider how the geometry and the **distribution of material volume** along this axis influence the COM. 
+Focus on how much material is present at different positions along the axis, not just where the edges are. 
+
+Explain your reasoning and include uncertainty in your interpretation. 
+Return a numerical COM estimate and an uncertainty value (sigma). 
+
+End with exactly this format:
+COM: <estimate between -1 and +1>
+SIGMA: <uncertainty>

@@ -1,0 +1,627 @@
+Loading feature extractor checkpoint from /home/maggiewang/Workspace/IsaacLab/logs/viper_push/feature_extractor/2025-01-09_15-30-37/cnn_35000_0.09840014576911926.pth
+self.seed = 42
+[BasePlayer] Creating regular env:  RealWorldEnv-v0
+Initializing RealWorldEnv...
+Target object pose: [0.3, -0.2, 0.005, 0.7071054825112363, 0.0, -0.7071080798594735, 0.0]
+{'observation_space': Box(-5.0, 5.0, (28,), float32), 'action_space': Box(-1.0, 1.0, (7,), float32), 'agents': 1, 'value_size': 1}
+build mlp: 28
+RunningMeanStd:  (1,)
+RunningMeanStd:  (28,)
+=> loading checkpoint '/home/maggiewang/Workspace/IsaacLab/logs/rl_games/viper_push_novision_ik_rel_block_model/2025-01-28_11-44-16/nn/last_viper_push_novision_ik_rel_block_model_ep_300_rew_155.72318.pth'
+Loaded agent from: /home/maggiewang/Workspace/IsaacLab/logs/rl_games/viper_push_novision_ik_rel_block_model/2025-01-28_11-44-16/nn/last_viper_push_novision_ik_rel_block_model_ep_300_rew_155.72318.pth
+Retrieved environment from RL-Games.
+--- In reset ---
+SENT EE POSE (without offset): [0.473, -0.0, 0.122], [0.878, -0.0, 0.479, -0.0]
+Current line number: 0
+--- In step ---
+Current line number: 1
+Actual ee pose: [0.473, -0.0, 0.122], source_rot: [0.878, -0.0, 0.479, -0.0]
+source_pos    : [0.414, 0.04, 0.068], source_rot: [0.8619999885559082, -0.009999999776482582, 0.5070000290870667, 0.0010000000474974513]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.08963465426536199
+delta_scaled: [-0.03, 0.03, -0.03, 0.03, -0.005, -0.03]
+target_pos: [0.384, 0.07, 0.038], target_rot: [0.863, -0.004, 0.505, -0.019]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.384, 0.07, 0.038], [0.863, -0.004, 0.505, -0.019]
+--- In step ---
+Current line number: 2
+Actual ee pose: [0.46, 0.011, 0.106], source_rot: [0.873, -0.001, 0.487, -0.012]
+source_pos    : [0.386, 0.059, 0.055], source_rot: [0.8500000238418579, -0.014000000432133675, 0.5260000228881836, 0.0020000000949949026]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.10188529399890019
+delta_scaled: [-0.03, 0.03, -0.014, 0.03, 0.03, -0.03]
+target_pos: [0.356, 0.089, 0.041], target_rot: [0.842, -0.009, 0.538, -0.019]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.356, 0.089, 0.041], [0.842, -0.009, 0.538, -0.019]
+--- In step ---
+Current line number: 3
+Actual ee pose: [0.453, 0.02, 0.1], source_rot: [0.87, -0.0, 0.493, -0.014]
+source_pos    : [0.359, 0.078, 0.049], source_rot: [0.8389999866485596, -0.013000000268220901, 0.5440000295639038, 0.0]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.12126027479278466
+delta_scaled: [-0.03, 0.03, -0.007, 0.03, 0.03, -0.03]
+target_pos: [0.329, 0.108, 0.041], target_rot: [0.831, -0.009, 0.557, -0.021]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.329, 0.108, 0.041], [0.831, -0.009, 0.557, -0.021]
+--- In step ---
+Current line number: 4
+Actual ee pose: [0.427, 0.046, 0.084], source_rot: [0.86, 0.001, 0.511, -0.014]
+source_pos    : [0.334, 0.096, 0.052], source_rot: [0.8259999752044678, -0.006000000052154064, 0.5640000104904175, -0.006000000052154064]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.11069725978320402
+delta_scaled: [-0.03, 0.03, 0.0, 0.03, 0.03, -0.03]
+target_pos: [0.304, 0.126, 0.053], target_rot: [0.817, -0.002, 0.576, -0.027]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.304, 0.126, 0.053], [0.817, -0.002, 0.576, -0.027]
+--- In step ---
+Current line number: 5
+Actual ee pose: [0.408, 0.065, 0.078], source_rot: [0.851, 0.004, 0.524, -0.013]
+source_pos    : [0.31, 0.114, 0.062], source_rot: [0.8130000233650208, 0.004000000189989805, 0.5820000171661377, -0.014000000432133675]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.11094266837260987
+delta_scaled: [-0.03, 0.03, 0.013, 0.03, 0.03, -0.03]
+target_pos: [0.28, 0.144, 0.075], target_rot: [0.804, 0.008, 0.594, -0.035]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.28, 0.144, 0.075], [0.804, 0.008, 0.594, -0.035]
+--- In step ---
+Current line number: 6
+Actual ee pose: [0.398, 0.075, 0.078], source_rot: [0.847, 0.007, 0.532, -0.013]
+source_pos    : [0.288, 0.133, 0.075], source_rot: [0.800000011920929, 0.014999999664723873, 0.6000000238418579, -0.02199999988079071]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.12489667525544766
+delta_scaled: [-0.03, 0.03, 0.02, 0.03, 0.03, -0.03]
+target_pos: [0.258, 0.163, 0.095], target_rot: [0.79, 0.019, 0.611, -0.043]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.258, 0.163, 0.095], [0.79, 0.019, 0.611, -0.043]
+--- In step ---
+Current line number: 7
+Actual ee pose: [0.368, 0.103, 0.081], source_rot: [0.833, 0.014, 0.553, -0.014]
+source_pos    : [0.267, 0.151, 0.082], source_rot: [0.7910000085830688, 0.00800000037997961, 0.6110000014305115, -0.035999998450279236]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.11153945068327825
+delta_scaled: [-0.03, 0.03, 0.023, 0.03, 0.03, -0.03]
+target_pos: [0.237, 0.181, 0.105], target_rot: [0.781, 0.011, 0.622, -0.057]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.237, 0.181, 0.105], [0.781, 0.011, 0.622, -0.057]
+--- In step ---
+Current line number: 8
+Actual ee pose: [0.348, 0.122, 0.084], source_rot: [0.823, 0.017, 0.568, -0.017]
+source_pos    : [0.254, 0.171, 0.065], source_rot: [0.7870000004768372, -0.0020000000949949026, 0.6150000095367432, -0.04500000178813934]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.10759665877468418
+delta_scaled: [-0.03, 0.03, 0.008, -0.015, 0.03, -0.03]
+target_pos: [0.224, 0.201, 0.074], target_rot: [0.777, -0.016, 0.627, -0.052]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.224, 0.201, 0.074], [0.777, -0.016, 0.627, -0.052]
+--- In step ---
+Current line number: 9
+Actual ee pose: [0.328, 0.141, 0.082], source_rot: [0.813, 0.015, 0.582, -0.019]
+source_pos    : [0.285, 0.201, 0.062], source_rot: [0.7979999780654907, 0.004999999888241291, 0.6010000109672546, -0.04600000008940697]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.076558408710124
+delta_scaled: [-0.022, 0.03, -0.029, -0.03, 0.03, -0.03]
+target_pos: [0.263, 0.231, 0.034], target_rot: [0.788, -0.015, 0.613, -0.049]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.024, -0.5, -0.5, -0.504, -0.496]
+SENT EE POSE (without offset): [0.263, 0.231, 0.034], [0.788, -0.015, 0.613, -0.049]
+--- In step ---
+Current line number: 10
+Actual ee pose: [0.32, 0.158, 0.073], source_rot: [0.806, 0.012, 0.591, -0.022]
+source_pos    : [0.303, 0.226, 0.058], source_rot: [0.8169999718666077, -0.0020000000949949026, 0.5740000009536743, -0.04800000041723251]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.07185024691290115
+delta_scaled: [0.03, 0.03, -0.03, -0.03, 0.008, -0.03]
+target_pos: [0.333, 0.256, 0.028], target_rot: [0.814, -0.023, 0.579, -0.052]
+ESTIMATED OBJECT POSE: [0.3, 0.196, 0.024, -0.502, -0.5, -0.504, -0.493]
+SENT EE POSE (without offset): [0.333, 0.256, 0.028], [0.814, -0.023, 0.579, -0.052]
+--- In step ---
+Current line number: 11
+Actual ee pose: [0.324, 0.173, 0.067], source_rot: [0.806, 0.006, 0.591, -0.027]
+source_pos    : [0.301, 0.243, 0.058], source_rot: [0.8330000042915344, -0.008999999612569809, 0.550000011920929, -0.061000000685453415]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.07448513097002714
+delta_scaled: [0.009, 0.03, -0.03, -0.03, -0.03, -0.03]
+target_pos: [0.31, 0.273, 0.028], target_rot: [0.84, -0.031, 0.538, -0.065]
+ESTIMATED OBJECT POSE: [0.299, 0.2, 0.031, -0.544, -0.455, -0.523, -0.473]
+SENT EE POSE (without offset): [0.31, 0.273, 0.028], [0.84, -0.031, 0.538, -0.065]
+--- In step ---
+Current line number: 12
+Actual ee pose: [0.324, 0.189, 0.061], source_rot: [0.809, -0.002, 0.587, -0.036]
+source_pos    : [0.29, 0.254, 0.059], source_rot: [0.8460000157356262, -0.02199999988079071, 0.527999997138977, -0.06700000166893005]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.07348586941035569
+delta_scaled: [-0.019, 0.03, -0.024, -0.03, -0.03, -0.03]
+target_pos: [0.272, 0.284, 0.035], target_rot: [0.852, -0.044, 0.516, -0.071]
+ESTIMATED OBJECT POSE: [0.298, 0.199, 0.029, -0.527, -0.475, -0.508, -0.488]
+SENT EE POSE (without offset): [0.272, 0.284, 0.035], [0.852, -0.044, 0.516, -0.071]
+--- In step ---
+Current line number: 13
+Actual ee pose: [0.317, 0.205, 0.056], source_rot: [0.812, -0.012, 0.582, -0.045]
+source_pos    : [0.269, 0.231, 0.059], source_rot: [0.8510000109672546, -0.04500000178813934, 0.5180000066757202, -0.0729999989271164]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.05468128152564655
+delta_scaled: [-0.03, 0.018, -0.016, -0.03, -0.03, -0.03]
+target_pos: [0.239, 0.248, 0.044], target_rot: [0.857, -0.067, 0.506, -0.078]
+ESTIMATED OBJECT POSE: [0.291, 0.185, 0.025, -0.512, -0.513, -0.487, -0.486]
+SENT EE POSE (without offset): [0.239, 0.248, 0.044], [0.857, -0.067, 0.506, -0.078]
+--- In step ---
+Current line number: 14
+Actual ee pose: [0.305, 0.229, 0.049], source_rot: [0.82, -0.025, 0.569, -0.057]
+source_pos    : [0.243, 0.199, 0.066], source_rot: [0.847000002861023, -0.0689999982714653, 0.5170000195503235, -0.10100000351667404]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.07070766961497527
+delta_scaled: [-0.03, -0.03, 0.005, -0.03, -0.03, -0.03]
+target_pos: [0.213, 0.169, 0.071], target_rot: [0.852, -0.091, 0.505, -0.105]
+ESTIMATED OBJECT POSE: [0.264, 0.145, 0.025, -0.502, -0.502, -0.498, -0.498]
+SENT EE POSE (without offset): [0.213, 0.169, 0.071], [0.852, -0.091, 0.505, -0.105]
+--- In step ---
+Current line number: 15
+Actual ee pose: [0.292, 0.252, 0.043], source_rot: [0.832, -0.036, 0.55, -0.066]
+source_pos    : [0.219, 0.172, 0.056], source_rot: [0.847000002861023, -0.09300000220537186, 0.5099999904632568, -0.11299999803304672]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.10887119021220085
+delta_scaled: [-0.03, -0.03, 0.026, -0.03, -0.03, -0.03]
+target_pos: [0.189, 0.142, 0.083], target_rot: [0.851, -0.116, 0.498, -0.117]
+ESTIMATED OBJECT POSE: [0.255, 0.129, 0.025, -0.5, -0.5, -0.501, -0.5]
+SENT EE POSE (without offset): [0.189, 0.142, 0.083], [0.851, -0.116, 0.498, -0.117]
+--- In step ---
+Current line number: 16
+Actual ee pose: [0.277, 0.276, 0.037], source_rot: [0.847, -0.043, 0.525, -0.071]
+source_pos    : [0.194, 0.139, 0.067], source_rot: [0.8410000205039978, -0.11400000005960464, 0.5080000162124634, -0.1469999998807907]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.1631646987258375
+delta_scaled: [-0.03, -0.03, -0.004, -0.03, -0.03, -0.03]
+target_pos: [0.164, 0.109, 0.063], target_rot: [0.844, -0.137, 0.496, -0.15]
+ESTIMATED OBJECT POSE: [0.233, 0.06, 0.025, -0.331, -0.331, -0.625, -0.625]
+SENT EE POSE (without offset): [0.164, 0.109, 0.063], [0.844, -0.137, 0.496, -0.15]
+--- In step ---
+Current line number: 17
+Actual ee pose: [0.261, 0.271, 0.04], source_rot: [0.852, -0.052, 0.516, -0.078]
+source_pos    : [0.2, 0.122, 0.046], source_rot: [0.847000002861023, -0.1289999932050705, 0.4950000047683716, -0.14300000667572021]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.16191432638207834
+delta_scaled: [-0.03, -0.03, 0.029, -0.03, -0.03, -0.03]
+target_pos: [0.17, 0.092, 0.075], target_rot: [0.85, -0.152, 0.482, -0.146]
+ESTIMATED OBJECT POSE: [0.232, 0.038, 0.024, -0.295, -0.303, -0.641, -0.64]
+SENT EE POSE (without offset): [0.17, 0.092, 0.075], [0.85, -0.152, 0.482, -0.146]
+--- In step ---
+Current line number: 18
+Actual ee pose: [0.232, 0.23, 0.051], source_rot: [0.849, -0.075, 0.514, -0.098]
+source_pos    : [0.184, 0.095, 0.043], source_rot: [0.8460000157356262, -0.15600000321865082, 0.4880000054836273, -0.15000000596046448]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.14382414886453693
+delta_scaled: [0.009, -0.03, -0.03, -0.03, -0.03, -0.03]
+target_pos: [0.193, 0.065, 0.013], target_rot: [0.848, -0.178, 0.475, -0.153]
+ESTIMATED OBJECT POSE: [0.233, 0.018, 0.025, -0.294, -0.294, -0.643, -0.643]
+SENT EE POSE (without offset): [0.193, 0.065, 0.013], [0.848, -0.178, 0.475, -0.153]
+--- In step ---
+Current line number: 19
+Actual ee pose: [0.231, 0.216, 0.046], source_rot: [0.85, -0.083, 0.508, -0.106]
+source_pos    : [0.206, 0.079, 0.038], source_rot: [0.8529999852180481, -0.17399999499320984, 0.47200000286102295, -0.1379999965429306]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.139542453865917
+delta_scaled: [-0.016, -0.03, 0.004, -0.03, -0.03, -0.012]
+target_pos: [0.189, 0.049, 0.042], target_rot: [0.857, -0.192, 0.46, -0.134]
+ESTIMATED OBJECT POSE: [0.245, -0.001, 0.025, -0.358, -0.358, -0.61, -0.61]
+SENT EE POSE (without offset): [0.189, 0.049, 0.042], [0.857, -0.192, 0.46, -0.134]
+--- In step ---
+Current line number: 20
+Actual ee pose: [0.226, 0.175, 0.044], source_rot: [0.854, -0.109, 0.495, -0.119]
+source_pos    : [0.227, 0.062, 0.04], source_rot: [0.8610000014305115, -0.19499999284744263, 0.45399999618530273, -0.11999999731779099]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.11248550296806589
+delta_scaled: [0.03, -0.03, -0.007, -0.03, -0.03, 0.003]
+target_pos: [0.257, 0.032, 0.034], target_rot: [0.865, -0.209, 0.443, -0.11]
+ESTIMATED OBJECT POSE: [0.255, -0.019, 0.025, -0.409, -0.409, -0.577, -0.577]
+SENT EE POSE (without offset): [0.257, 0.032, 0.034], [0.865, -0.209, 0.443, -0.11]
+--- In step ---
+Current line number: 21
+Actual ee pose: [0.241, 0.149, 0.043], source_rot: [0.861, -0.123, 0.478, -0.122]
+source_pos    : [0.218, 0.038, 0.038], source_rot: [0.859000027179718, -0.2280000001192093, 0.4449999928474426, -0.10899999737739563]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.11383421092822348
+delta_scaled: [0.028, -0.03, 0.004, -0.03, -0.03, 0.03]
+target_pos: [0.246, 0.008, 0.042], target_rot: [0.864, -0.235, 0.436, -0.087]
+ESTIMATED OBJECT POSE: [0.257, -0.032, 0.025, -0.438, -0.438, -0.555, -0.555]
+SENT EE POSE (without offset): [0.246, 0.008, 0.042], [0.864, -0.235, 0.436, -0.087]
+--- In step ---
+Current line number: 22
+Actual ee pose: [0.246, 0.136, 0.044], source_rot: [0.864, -0.131, 0.47, -0.12]
+source_pos    : [0.235, 0.023, 0.043], source_rot: [0.8640000224113464, -0.24400000274181366, 0.42800000309944153, -0.10199999809265137]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.1136456968650303
+delta_scaled: [-0.006, -0.03, 0.005, -0.03, -0.03, 0.03]
+target_pos: [0.228, -0.007, 0.047], target_rot: [0.868, -0.252, 0.42, -0.079]
+ESTIMATED OBJECT POSE: [0.263, -0.049, 0.025, -0.476, -0.489, -0.52, -0.513]
+SENT EE POSE (without offset): [0.228, -0.007, 0.047], [0.868, -0.252, 0.42, -0.079]
+--- In step ---
+Current line number: 23
+Actual ee pose: [0.255, 0.098, 0.048], source_rot: [0.871, -0.156, 0.451, -0.115]
+source_pos    : [0.231, 0.004, 0.039], source_rot: [0.8619999885559082, -0.2669999897480011, 0.4180000126361847, -0.10599999874830246]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.09677024978542607
+delta_scaled: [0.022, -0.03, 0.007, -0.03, -0.03, -0.002]
+target_pos: [0.253, -0.026, 0.046], target_rot: [0.864, -0.282, 0.407, -0.096]
+ESTIMATED OBJECT POSE: [0.261, -0.068, 0.025, -0.484, -0.484, -0.516, -0.516]
+SENT EE POSE (without offset): [0.253, -0.026, 0.046], [0.864, -0.282, 0.407, -0.096]
+--- In step ---
+Current line number: 24
+Actual ee pose: [0.263, 0.074, 0.05], source_rot: [0.875, -0.177, 0.435, -0.116]
+source_pos    : [0.234, -0.013, 0.044], source_rot: [0.8610000014305115, -0.2800000011920929, 0.4090000092983246, -0.1120000034570694]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.09095010624133719
+delta_scaled: [-0.002, -0.03, -0.002, -0.03, -0.03, -0.03]
+target_pos: [0.232, -0.042, 0.042], target_rot: [0.861, -0.301, 0.393, -0.114]
+ESTIMATED OBJECT POSE: [0.263, -0.085, 0.025, -0.488, -0.488, -0.512, -0.512]
+SENT EE POSE (without offset): [0.232, -0.042, 0.042], [0.861, -0.301, 0.393, -0.114]
+--- In step ---
+Current line number: 25
+Actual ee pose: [0.264, 0.049, 0.05], source_rot: [0.876, -0.2, 0.422, -0.123]
+source_pos    : [0.241, -0.029, 0.04], source_rot: [0.8610000014305115, -0.29899999499320984, 0.39500001072883606, -0.11599999666213989]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.08185117721319618
+delta_scaled: [0.005, -0.03, 0.01, -0.03, -0.03, -0.03]
+target_pos: [0.246, -0.059, 0.049], target_rot: [0.86, -0.32, 0.379, -0.119]
+ESTIMATED OBJECT POSE: [0.266, -0.104, 0.025, -0.506, -0.506, -0.494, -0.494]
+SENT EE POSE (without offset): [0.246, -0.059, 0.049], [0.86, -0.32, 0.379, -0.119]
+--- In step ---
+Current line number: 26
+Actual ee pose: [0.261, 0.015, 0.049], source_rot: [0.874, -0.234, 0.406, -0.128]
+source_pos    : [0.244, -0.044, 0.042], source_rot: [0.859000027179718, -0.3149999976158142, 0.38600000739097595, -0.11800000071525574]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.062091549627982245
+delta_scaled: [0.009, -0.03, -0.008, -0.03, -0.03, -0.03]
+target_pos: [0.253, -0.074, 0.034], target_rot: [0.858, -0.335, 0.371, -0.121]
+ESTIMATED OBJECT POSE: [0.267, -0.12, 0.025, -0.522, -0.522, -0.477, -0.477]
+SENT EE POSE (without offset): [0.253, -0.074, 0.034], [0.858, -0.335, 0.371, -0.121]
+--- In step ---
+Current line number: 27
+Actual ee pose: [0.263, 0.005, 0.049], source_rot: [0.873, -0.245, 0.4, -0.133]
+source_pos    : [0.246, -0.058, 0.041], source_rot: [0.8569999933242798, -0.3179999887943268, 0.3869999945163727, -0.11999999731779099]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.0660452571550453
+delta_scaled: [0.004, -0.03, 0.003, -0.03, -0.017, -0.03]
+target_pos: [0.249, -0.088, 0.044], target_rot: [0.854, -0.337, 0.377, -0.124]
+ESTIMATED OBJECT POSE: [0.266, -0.134, 0.025, -0.536, -0.535, -0.462, -0.462]
+SENT EE POSE (without offset): [0.249, -0.088, 0.044], [0.854, -0.337, 0.377, -0.124]
+--- In step ---
+Current line number: 28
+Actual ee pose: [0.266, -0.022, 0.049], source_rot: [0.87, -0.273, 0.387, -0.14]
+source_pos    : [0.249, -0.073, 0.041], source_rot: [0.8519999980926514, -0.32600000500679016, 0.3919999897480011, -0.11800000071525574]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.054379553847259225
+delta_scaled: [-0.0, -0.03, -0.005, -0.03, 0.021, -0.03]
+target_pos: [0.249, -0.103, 0.036], target_rot: [0.841, -0.343, 0.398, -0.129]
+ESTIMATED OBJECT POSE: [0.265, -0.15, 0.025, -0.554, -0.554, -0.439, -0.439]
+SENT EE POSE (without offset): [0.249, -0.103, 0.036], [0.841, -0.343, 0.398, -0.129]
+--- In step ---
+Current line number: 29
+Actual ee pose: [0.265, -0.046, 0.049], source_rot: [0.866, -0.295, 0.379, -0.14]
+source_pos    : [0.247, -0.088, 0.041], source_rot: [0.8450000286102295, -0.33500000834465027, 0.39899998903274536, -0.11699999868869781]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.046998108735204346
+delta_scaled: [0.002, -0.03, -0.002, -0.03, 0.03, -0.03]
+target_pos: [0.249, -0.118, 0.039], target_rot: [0.832, -0.352, 0.409, -0.129]
+ESTIMATED OBJECT POSE: [0.264, -0.165, 0.025, -0.55, -0.55, -0.444, -0.445]
+SENT EE POSE (without offset): [0.249, -0.118, 0.039], [0.832, -0.352, 0.409, -0.129]
+--- In step ---
+Current line number: 30
+Actual ee pose: [0.265, -0.052, 0.049], source_rot: [0.864, -0.301, 0.38, -0.14]
+source_pos    : [0.252, -0.104, 0.046], source_rot: [0.8399999737739563, -0.3409999907016754, 0.4059999883174896, -0.11800000071525574]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.05408154499368998
+delta_scaled: [-0.004, -0.03, -0.001, -0.03, 0.03, -0.03]
+target_pos: [0.247, -0.134, 0.045], target_rot: [0.826, -0.358, 0.415, -0.129]
+ESTIMATED OBJECT POSE: [0.263, -0.181, 0.025, -0.569, -0.57, -0.419, -0.421]
+SENT EE POSE (without offset): [0.247, -0.134, 0.045], [0.826, -0.358, 0.415, -0.129]
+--- In step ---
+Current line number: 31
+Actual ee pose: [0.263, -0.078, 0.047], source_rot: [0.853, -0.321, 0.386, -0.138]
+source_pos    : [0.252, -0.116, 0.053], source_rot: [0.8349999785423279, -0.33399999141693115, 0.4189999997615814, -0.12800000607967377]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.0406580293343572
+delta_scaled: [0.001, -0.03, 0.004, -0.03, 0.03, -0.03]
+target_pos: [0.253, -0.146, 0.057], target_rot: [0.821, -0.351, 0.428, -0.139]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.253, -0.146, 0.057], [0.821, -0.351, 0.428, -0.139]
+--- In step ---
+Current line number: 32
+Actual ee pose: [0.264, -0.088, 0.048], source_rot: [0.849, -0.325, 0.393, -0.138]
+source_pos    : [0.251, -0.116, 0.062], source_rot: [0.8309999704360962, -0.3199999928474426, 0.4300000071525574, -0.14800000190734863]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.03380109044359166
+delta_scaled: [-0.002, -0.018, 0.01, -0.03, 0.03, -0.03]
+target_pos: [0.25, -0.134, 0.072], target_rot: [0.817, -0.337, 0.44, -0.158]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.25, -0.134, 0.072], [0.817, -0.337, 0.44, -0.158]
+--- In step ---
+Current line number: 33
+Actual ee pose: [0.262, -0.097, 0.052], source_rot: [0.843, -0.328, 0.403, -0.144]
+source_pos    : [0.242, -0.12, 0.065], source_rot: [0.8240000009536743, -0.3100000023841858, 0.4449999928474426, -0.16699999570846558]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.033161649681409264
+delta_scaled: [-0.001, 0.002, 0.011, -0.03, 0.03, -0.03]
+target_pos: [0.241, -0.117, 0.076], target_rot: [0.809, -0.326, 0.455, -0.177]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.241, -0.117, 0.076], [0.809, -0.326, 0.455, -0.177]
+--- In step ---
+Current line number: 34
+Actual ee pose: [0.258, -0.102, 0.056], source_rot: [0.835, -0.33, 0.412, -0.154]
+source_pos    : [0.241, -0.129, 0.07], source_rot: [0.8180000185966492, -0.3050000071525574, 0.453000009059906, -0.18199999630451202]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.034997782113865915
+delta_scaled: [-0.01, -0.001, 0.004, -0.03, 0.03, -0.03]
+target_pos: [0.231, -0.13, 0.073], target_rot: [0.803, -0.321, 0.463, -0.192]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.231, -0.13, 0.073], [0.803, -0.321, 0.463, -0.192]
+--- In step ---
+Current line number: 35
+Actual ee pose: [0.253, -0.108, 0.063], source_rot: [0.826, -0.332, 0.425, -0.165]
+source_pos    : [0.243, -0.14, 0.073], source_rot: [0.8130000233650208, -0.3019999861717224, 0.45899999141693115, -0.19099999964237213]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.034609703673823315
+delta_scaled: [-0.003, -0.013, 0.003, -0.03, 0.03, -0.03]
+target_pos: [0.24, -0.152, 0.076], target_rot: [0.799, -0.318, 0.47, -0.201]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.24, -0.152, 0.076], [0.799, -0.318, 0.47, -0.201]
+--- In step ---
+Current line number: 36
+Actual ee pose: [0.251, -0.116, 0.065], source_rot: [0.82, -0.33, 0.434, -0.172]
+source_pos    : [0.25, -0.149, 0.075], source_rot: [0.8169999718666077, -0.2809999883174896, 0.4659999907016754, -0.19300000369548798]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.03481598934330978
+delta_scaled: [-0.0, -0.017, -0.001, -0.015, 0.03, -0.03]
+target_pos: [0.25, -0.166, 0.075], target_rot: [0.804, -0.291, 0.475, -0.206]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.25, -0.166, 0.075], [0.804, -0.291, 0.475, -0.206]
+--- In step ---
+Current line number: 37
+Actual ee pose: [0.251, -0.124, 0.066], source_rot: [0.817, -0.324, 0.443, -0.179]
+source_pos    : [0.259, -0.154, 0.075], source_rot: [0.8180000185966492, -0.2590000033378601, 0.47200000286102295, -0.20100000500679016]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.03174708469387682
+delta_scaled: [0.004, -0.016, -0.003, 0.03, 0.03, -0.03]
+target_pos: [0.263, -0.17, 0.073], target_rot: [0.812, -0.251, 0.477, -0.224]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.263, -0.17, 0.073], [0.812, -0.251, 0.477, -0.224]
+--- In step ---
+Current line number: 38
+Actual ee pose: [0.253, -0.132, 0.067], source_rot: [0.815, -0.312, 0.45, -0.187]
+source_pos    : [0.264, -0.157, 0.075], source_rot: [0.8190000057220459, -0.23600000143051147, 0.47999998927116394, -0.20900000631809235]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.0286474306175283
+delta_scaled: [0.008, -0.006, -0.008, 0.03, 0.03, -0.03]
+target_pos: [0.271, -0.163, 0.067], target_rot: [0.812, -0.227, 0.485, -0.232]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.271, -0.163, 0.067], [0.812, -0.227, 0.485, -0.232]
+--- In step ---
+Current line number: 39
+Actual ee pose: [0.256, -0.137, 0.067], source_rot: [0.814, -0.298, 0.458, -0.195]
+source_pos    : [0.266, -0.159, 0.074], source_rot: [0.8199999928474426, -0.21299999952316284, 0.4860000014305115, -0.2160000056028366]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.02519663405174003
+delta_scaled: [0.004, -0.004, -0.007, 0.03, 0.027, -0.03]
+target_pos: [0.27, -0.163, 0.067], target_rot: [0.813, -0.205, 0.49, -0.239]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.27, -0.163, 0.067], [0.813, -0.205, 0.49, -0.239]
+--- In step ---
+Current line number: 40
+Actual ee pose: [0.258, -0.142, 0.066], source_rot: [0.813, -0.284, 0.465, -0.204]
+source_pos    : [0.266, -0.159, 0.071], source_rot: [0.8199999928474426, -0.1940000057220459, 0.4909999966621399, -0.22200000286102295]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.01938455725804052
+delta_scaled: [0.001, -0.003, -0.005, 0.03, 0.018, -0.03]
+target_pos: [0.266, -0.162, 0.066], target_rot: [0.815, -0.187, 0.491, -0.243]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.266, -0.162, 0.066], [0.815, -0.187, 0.491, -0.243]
+--- In step ---
+Current line number: 41
+Actual ee pose: [0.259, -0.145, 0.066], source_rot: [0.813, -0.268, 0.471, -0.211]
+source_pos    : [0.266, -0.157, 0.068], source_rot: [0.8209999799728394, -0.1809999942779541, 0.492000013589859, -0.22499999403953552]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.014017364700140034
+delta_scaled: [-0.0, -0.001, -0.005, 0.03, 0.005, -0.03]
+target_pos: [0.266, -0.158, 0.063], target_rot: [0.819, -0.175, 0.488, -0.245]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.266, -0.158, 0.063], [0.819, -0.175, 0.488, -0.245]
+--- In step ---
+Current line number: 42
+Actual ee pose: [0.26, -0.148, 0.065], source_rot: [0.814, -0.253, 0.475, -0.217]
+source_pos    : [0.269, -0.156, 0.065], source_rot: [0.8259999752044678, -0.17399999499320984, 0.4880000054836273, -0.2240000069141388]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.012559606850783339
+delta_scaled: [0.001, 0.0, -0.005, 0.03, -0.01, -0.03]
+target_pos: [0.27, -0.156, 0.06], target_rot: [0.827, -0.17, 0.477, -0.242]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.27, -0.156, 0.06], [0.827, -0.17, 0.477, -0.242]
+--- In step ---
+Current line number: 43
+Actual ee pose: [0.262, -0.149, 0.064], source_rot: [0.817, -0.239, 0.476, -0.222]
+source_pos    : [0.272, -0.155, 0.063], source_rot: [0.8320000171661377, -0.17000000178813934, 0.4819999933242798, -0.21400000154972076]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.012272803201689863
+delta_scaled: [0.003, -0.001, -0.003, 0.03, -0.027, -0.024]
+target_pos: [0.275, -0.157, 0.06], target_rot: [0.839, -0.166, 0.465, -0.229]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.275, -0.157, 0.06], [0.839, -0.166, 0.465, -0.229]
+--- In step ---
+Current line number: 44
+Actual ee pose: [0.264, -0.15, 0.064], source_rot: [0.821, -0.227, 0.474, -0.223]
+source_pos    : [0.272, -0.153, 0.062], source_rot: [0.8410000205039978, -0.17299999296665192, 0.47600001096725464, -0.1889999955892563]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.008363920018769466
+delta_scaled: [0.002, -0.003, -0.0, 0.03, -0.03, -0.005]
+target_pos: [0.274, -0.156, 0.062], target_rot: [0.85, -0.165, 0.46, -0.196]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.274, -0.156, 0.062], [0.85, -0.165, 0.46, -0.196]
+--- In step ---
+Current line number: 45
+Actual ee pose: [0.266, -0.151, 0.063], source_rot: [0.827, -0.217, 0.471, -0.218]
+source_pos    : [0.269, -0.151, 0.064], source_rot: [0.8500000238418579, -0.17399999499320984, 0.4699999988079071, -0.164000004529953]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.003272957811785501
+delta_scaled: [-0.002, -0.003, 0.004, 0.03, -0.03, 0.03]
+target_pos: [0.268, -0.154, 0.068], target_rot: [0.861, -0.156, 0.458, -0.155]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.268, -0.154, 0.068], [0.861, -0.156, 0.458, -0.155]
+--- In step ---
+Current line number: 46
+Actual ee pose: [0.267, -0.152, 0.064], source_rot: [0.833, -0.206, 0.469, -0.208]
+source_pos    : [0.268, -0.147, 0.066], source_rot: [0.8560000061988831, -0.18000000715255737, 0.46399998664855957, -0.1420000046491623]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.005171402889461352
+delta_scaled: [-0.004, -0.004, 0.008, 0.03, -0.03, 0.03]
+target_pos: [0.263, -0.152, 0.075], target_rot: [0.867, -0.161, 0.452, -0.133]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.263, -0.152, 0.075], [0.867, -0.161, 0.452, -0.133]
+--- In step ---
+Current line number: 47
+Actual ee pose: [0.268, -0.153, 0.064], source_rot: [0.842, -0.19, 0.466, -0.192]
+source_pos    : [0.265, -0.144, 0.069], source_rot: [0.8579999804496765, -0.19200000166893005, 0.4580000042915344, -0.1289999932050705]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.010007513959558094
+delta_scaled: [-0.003, 0.0, 0.009, 0.018, -0.03, 0.03]
+target_pos: [0.262, -0.144, 0.078], target_rot: [0.868, -0.179, 0.447, -0.117]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.262, -0.144, 0.078], [0.868, -0.179, 0.447, -0.117]
+--- In step ---
+Current line number: 48
+Actual ee pose: [0.268, -0.154, 0.066], source_rot: [0.851, -0.175, 0.463, -0.176]
+source_pos    : [0.261, -0.142, 0.072], source_rot: [0.8569999933242798, -0.19200000166893005, 0.453000009059906, -0.1509999930858612]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.0148450966555654
+delta_scaled: [-0.003, 0.001, 0.01, -0.003, -0.03, 0.019]
+target_pos: [0.259, -0.14, 0.081], target_rot: [0.865, -0.192, 0.442, -0.14]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.259, -0.14, 0.081], [0.865, -0.192, 0.442, -0.14]
+--- In step ---
+Current line number: 49
+Actual ee pose: [0.266, -0.151, 0.068], source_rot: [0.853, -0.177, 0.46, -0.17]
+source_pos    : [0.254, -0.137, 0.072], source_rot: [0.8539999723434448, -0.1940000057220459, 0.4490000009536743, -0.17499999701976776]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.019373388913975317
+delta_scaled: [-0.002, 0.007, 0.007, -0.03, -0.03, -0.026]
+target_pos: [0.252, -0.13, 0.079], target_rot: [0.856, -0.216, 0.436, -0.177]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.252, -0.13, 0.079], [0.856, -0.216, 0.436, -0.177]
+--- In step ---
+Current line number: 50
+Actual ee pose: [0.264, -0.147, 0.07], source_rot: [0.854, -0.184, 0.456, -0.171]
+source_pos    : [0.245, -0.132, 0.07], source_rot: [0.8500000238418579, -0.20100000500679016, 0.44600000977516174, -0.19599999487400055]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.024449063250300582
+delta_scaled: [-0.004, 0.011, 0.005, -0.03, -0.03, -0.03]
+target_pos: [0.24, -0.122, 0.075], target_rot: [0.85, -0.223, 0.433, -0.199]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.24, -0.122, 0.075], [0.85, -0.223, 0.433, -0.199]
+--- In step ---
+Current line number: 51
+Actual ee pose: [0.261, -0.142, 0.071], source_rot: [0.853, -0.191, 0.453, -0.176]
+source_pos    : [0.237, -0.13, 0.069], source_rot: [0.8460000157356262, -0.20900000631809235, 0.4399999976158142, -0.21799999475479126]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.02652582783307925
+delta_scaled: [-0.007, 0.009, 0.003, -0.03, -0.03, -0.03]
+target_pos: [0.231, -0.12, 0.072], target_rot: [0.845, -0.232, 0.428, -0.221]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.231, -0.12, 0.072], [0.845, -0.232, 0.428, -0.221]
+--- In step ---
+Current line number: 52
+Actual ee pose: [0.256, -0.138, 0.07], source_rot: [0.851, -0.197, 0.451, -0.184]
+source_pos    : [0.231, -0.129, 0.068], source_rot: [0.8410000205039978, -0.21699999272823334, 0.4350000023841858, -0.23800000548362732]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.026265957882050207
+delta_scaled: [-0.005, 0.007, 0.002, -0.03, -0.03, -0.03]
+target_pos: [0.226, -0.121, 0.07], target_rot: [0.84, -0.24, 0.423, -0.241]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.226, -0.121, 0.07], [0.84, -0.24, 0.423, -0.241]
+--- In step ---
+Current line number: 53
+Actual ee pose: [0.251, -0.135, 0.069], source_rot: [0.848, -0.203, 0.45, -0.194]
+source_pos    : [0.228, -0.13, 0.068], source_rot: [0.8349999785423279, -0.22100000083446503, 0.4339999854564667, -0.25600001215934753]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.02282234213549634
+delta_scaled: [-0.004, 0.005, -0.0, -0.03, -0.024, -0.03]
+target_pos: [0.224, -0.126, 0.068], target_rot: [0.833, -0.243, 0.424, -0.259]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.224, -0.126, 0.068], [0.833, -0.243, 0.424, -0.259]
+--- In step ---
+Current line number: 54
+Actual ee pose: [0.246, -0.133, 0.068], source_rot: [0.844, -0.209, 0.449, -0.205]
+source_pos    : [0.234, -0.136, 0.07], source_rot: [0.8330000042915344, -0.20499999821186066, 0.4410000145435333, -0.2630000114440918]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.012752387369628733
+delta_scaled: [-0.002, -0.001, -0.001, -0.023, -0.004, -0.03]
+target_pos: [0.232, -0.137, 0.068], target_rot: [0.828, -0.222, 0.439, -0.27]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.232, -0.137, 0.068], [0.828, -0.222, 0.439, -0.27]
+--- In step ---
+Current line number: 55
+Actual ee pose: [0.244, -0.133, 0.067], source_rot: [0.842, -0.21, 0.448, -0.216]
+source_pos    : [0.252, -0.144, 0.072], source_rot: [0.8349999785423279, -0.1860000044107437, 0.4429999887943268, -0.2680000066757202]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.014766079536326304
+delta_scaled: [0.004, -0.01, -0.003, 0.015, 0.03, -0.03]
+target_pos: [0.256, -0.154, 0.069], target_rot: [0.826, -0.182, 0.45, -0.287]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.256, -0.154, 0.069], [0.826, -0.182, 0.45, -0.287]
+--- In step ---
+Current line number: 56
+Actual ee pose: [0.246, -0.137, 0.068], source_rot: [0.839, -0.206, 0.448, -0.228]
+source_pos    : [0.263, -0.149, 0.071], source_rot: [0.8379999995231628, -0.17800000309944153, 0.44699999690055847, -0.25699999928474426]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.021361015125706956
+delta_scaled: [0.017, -0.013, -0.008, 0.03, 0.03, -0.03]
+target_pos: [0.28, -0.162, 0.063], target_rot: [0.83, -0.168, 0.453, -0.279]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.28, -0.162, 0.063], [0.83, -0.168, 0.453, -0.279]
+--- In step ---
+Current line number: 57
+Actual ee pose: [0.249, -0.142, 0.069], source_rot: [0.836, -0.199, 0.449, -0.246]
+source_pos    : [0.262, -0.152, 0.069], source_rot: [0.8410000205039978, -0.17000000178813934, 0.4560000002384186, -0.23499999940395355]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.015538859959957357
+delta_scaled: [0.009, -0.009, -0.009, 0.03, 0.03, 0.007]
+target_pos: [0.271, -0.16, 0.061], target_rot: [0.838, -0.152, 0.466, -0.242]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.271, -0.16, 0.061], [0.838, -0.152, 0.466, -0.242]
+--- In step ---
+Current line number: 58
+Actual ee pose: [0.253, -0.145, 0.067], source_rot: [0.836, -0.191, 0.452, -0.245]
+source_pos    : [0.258, -0.154, 0.069], source_rot: [0.8450000286102295, -0.15399999916553497, 0.4650000035762787, -0.21699999272823334]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.01018883704067548
+delta_scaled: [-0.004, -0.008, -0.002, 0.03, 0.03, 0.03]
+target_pos: [0.253, -0.162, 0.067], target_rot: [0.843, -0.131, 0.477, -0.213]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.253, -0.162, 0.067], [0.843, -0.131, 0.477, -0.213]
+--- In step ---
+Current line number: 59
+Actual ee pose: [0.252, -0.148, 0.066], source_rot: [0.835, -0.181, 0.461, -0.241]
+source_pos    : [0.261, -0.156, 0.071], source_rot: [0.8500000238418579, -0.12700000405311584, 0.46799999475479126, -0.2070000022649765]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.012859715270531556
+delta_scaled: [-0.007, -0.007, 0.001, 0.03, 0.03, 0.03]
+target_pos: [0.253, -0.163, 0.072], target_rot: [0.847, -0.104, 0.48, -0.204]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.253, -0.163, 0.072], [0.847, -0.104, 0.48, -0.204]
+--- In step ---
+Current line number: 60
+Actual ee pose: [0.25, -0.151, 0.065], source_rot: [0.832, -0.167, 0.473, -0.236]
+source_pos    : [0.265, -0.156, 0.073], source_rot: [0.8539999723434448, -0.09300000220537186, 0.4690000116825104, -0.20399999618530273]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.0181830076949966
+delta_scaled: [0.0, -0.003, -0.001, 0.03, 0.03, 0.03]
+target_pos: [0.265, -0.159, 0.073], target_rot: [0.851, -0.071, 0.48, -0.2]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.265, -0.159, 0.073], [0.851, -0.071, 0.48, -0.2]
+--- In step ---
+Current line number: 61
+Actual ee pose: [0.249, -0.152, 0.064], source_rot: [0.83, -0.15, 0.485, -0.231]
+source_pos    : [0.266, -0.155, 0.074], source_rot: [0.8560000061988831, -0.0729999989271164, 0.47200000286102295, -0.19699999690055847]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.02047738017532593
+delta_scaled: [0.002, 0.002, -0.002, 0.03, 0.03, 0.03]
+target_pos: [0.269, -0.153, 0.072], target_rot: [0.853, -0.05, 0.483, -0.192]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.269, -0.153, 0.072], [0.853, -0.05, 0.483, -0.192]
+--- In step ---
+Current line number: 62
+Actual ee pose: [0.249, -0.152, 0.063], source_rot: [0.829, -0.132, 0.494, -0.226]
+source_pos    : [0.266, -0.154, 0.076], source_rot: [0.8560000061988831, -0.05700000002980232, 0.4749999940395355, -0.19499999284744263]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.021388892591279664
+delta_scaled: [-0.001, 0.003, -0.001, 0.03, 0.03, 0.03]
+target_pos: [0.265, -0.151, 0.075], target_rot: [0.853, -0.035, 0.486, -0.19]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.265, -0.151, 0.075], [0.853, -0.035, 0.486, -0.19]
+--- In step ---
+Current line number: 63
+Actual ee pose: [0.249, -0.152, 0.062], source_rot: [0.828, -0.114, 0.502, -0.221]
+source_pos    : [0.264, -0.153, 0.078], source_rot: [0.8550000190734863, -0.04800000041723251, 0.4779999852180481, -0.19699999690055847]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.021841340382826084
+delta_scaled: [-0.002, 0.003, 0.001, 0.016, 0.029, 0.03]
+target_pos: [0.262, -0.149, 0.079], target_rot: [0.851, -0.031, 0.489, -0.188]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.262, -0.149, 0.079], [0.851, -0.031, 0.489, -0.188]
+--- In step ---
+Current line number: 64
+Actual ee pose: [0.249, -0.152, 0.063], source_rot: [0.828, -0.099, 0.507, -0.217]
+source_pos    : [0.259, -0.145, 0.075], source_rot: [0.8500000238418579, -0.08699999749660492, 0.48500001430511475, -0.1850000023841858]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.016939666114355992
+delta_scaled: [-0.002, 0.006, 0.001, -0.01, 0.02, 0.029]
+target_pos: [0.257, -0.139, 0.076], target_rot: [0.848, -0.083, 0.495, -0.171]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.257, -0.139, 0.076], [0.848, -0.083, 0.495, -0.171]
+--- In step ---
+Current line number: 65
+Actual ee pose: [0.249, -0.15, 0.065], source_rot: [0.83, -0.096, 0.507, -0.209]
+source_pos    : [0.256, -0.137, 0.073], source_rot: [0.847000002861023, -0.11999999731779099, 0.48399999737739563, -0.18199999630451202]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.016639958729126304
+delta_scaled: [-0.002, 0.011, 0.002, -0.03, -0.005, 0.017]
+target_pos: [0.255, -0.126, 0.075], target_rot: [0.848, -0.129, 0.486, -0.167]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.255, -0.126, 0.075], [0.848, -0.129, 0.486, -0.167]
+--- In step ---
+Current line number: 66
+Actual ee pose: [0.25, -0.146, 0.067], source_rot: [0.834, -0.101, 0.504, -0.202]
+source_pos    : [0.253, -0.129, 0.071], source_rot: [0.8420000076293945, -0.14900000393390656, 0.4830000102519989, -0.1889999955892563]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.01760393180491513
+delta_scaled: [0.001, 0.013, 0.004, -0.03, -0.03, -0.002]
+target_pos: [0.254, -0.116, 0.075], target_rot: [0.846, -0.165, 0.473, -0.181]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.254, -0.116, 0.075], [0.846, -0.165, 0.473, -0.181]
+--- In step ---
+Current line number: 67
+Actual ee pose: [0.251, -0.14, 0.068], source_rot: [0.835, -0.112, 0.501, -0.199]
+source_pos    : [0.248, -0.122, 0.07], source_rot: [0.8360000252723694, -0.16599999368190765, 0.48100000619888306, -0.2070000022649765]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.01928566915449423
+delta_scaled: [0.0, 0.013, 0.004, -0.03, -0.03, -0.019]
+target_pos: [0.248, -0.108, 0.074], target_rot: [0.838, -0.187, 0.47, -0.205]
+ESTIMATED OBJECT POSE: [0.263, -0.182, 0.025, -0.57, -0.57, -0.419, -0.419]
+SENT EE POSE (without offset): [0.248, -0.108, 0.074], [0.838, -0.187, 0.47, -0.205]
+--- In step ---
+Current line number: 68
+Actual ee pose: [0.25, -0.134, 0.068], source_rot: [0.833, -0.124, 0.501, -0.199]
+source_pos    : [0.442, 0.02, 0.087], source_rot: [0.8730000257492065, -0.004000000189989805, 0.4880000054836273, 0.0]
+POS DIST BETWEEN ACTUAL AND ISAACLAB (source): 0.24761531722668353
+delta_scaled: [-0.001, 0.014, 0.003, -0.03, -0.03, -0.03]
+target_pos: [0.441, 0.034, 0.09], target_rot: [0.88, -0.025, 0.475, -0.006]
+ESTIMATED OBJECT POSE: [0.3, 0.195, 0.025, -0.5, -0.5, -0.5, -0.5]
+SENT EE POSE (without offset): [0.441, 0.034, 0.09], [0.88, -0.025, 0.475, -0.006]

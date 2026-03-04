@@ -1,0 +1,21 @@
+
+PROMPT = """You are estimating the 1D center of mass (COM) of the object in this image.
+
+Axis convention (in object coordinates, not necessarily image coordinates):
+- Left edge of object = -1
+- Right edge of object = +1
+- Midpoint of object = 0
+
+Task:
+1. Use only visual evidence (shape, size, materials).
+2. Output COM as a single float between -1 and +1.
+3. Output an uncertainty estimate sigma (float >= 0).
+4. Provide detailed but precise reasoning.
+
+Output STRICT JSON in this format only:
+{
+  "com": <float>,
+  "sigma": <float>,
+  "reason": "<reasoning>"
+}
+"""

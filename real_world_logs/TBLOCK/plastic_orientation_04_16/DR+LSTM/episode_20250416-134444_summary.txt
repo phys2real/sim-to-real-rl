@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_with_orientation1_ep_2000_rew_1525.6552.pth
+Timestamp: 2025-04-16 13:44:44.215183
+Success: False
+Duration: 31.40s
+Final Position Error: 0.1870m
+Final Orientation Error: 48.97°
+Notes:
+DR + LSTM, plastic bag wrap and plastic picnic tablecloth
+Started at 90 degrees rotation

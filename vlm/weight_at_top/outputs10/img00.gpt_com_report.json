@@ -1,0 +1,22 @@
+{
+  "timestamp": "2025-09-03T17:35:40",
+  "image": "images_red/img00.jpg",
+  "model": "gpt-5",
+  "prompt": "Here is an image of my object. \nThe object's left edge is -1, the object's right edge is +1, and the object's midpoint is 0 on the left-right axis.\nThe red verticle line is the midpoint (0) of the object and the left-right axis.\nBased on the shape, volume distribution, and apparent materials in the image, \nplease estimate the overall center of mass position along this axis. \nUse the visual evidence to infer relative contributions. \nGive me a single numerical COM estimate along with an uncertainty estimate (sigma) and explain your reasoning.\n\nPlease end your response with:\nCOM: [your estimate]\nSIGMA: [your uncertainty]\n",
+  "N": 3,
+  "estimates_com": [
+    0.24,
+    0.3,
+    0.42
+  ],
+  "estimates_sigma_reported": [
+    0.15,
+    0.12,
+    0.12
+  ],
+  "mean": 0.32,
+  "std": 0.0916515138991168,
+  "sigma_mean": 0.13,
+  "sigma_std": 0.017320508075688773,
+  "runs_count": 3
+}

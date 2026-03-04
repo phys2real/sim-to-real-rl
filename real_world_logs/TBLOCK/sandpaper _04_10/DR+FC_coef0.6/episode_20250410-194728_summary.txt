@@ -1,0 +1,7 @@
+Policy: last_xarm_push_ik_rel_conditional_physics7_scale10cm_ep_1500_rew_403.5914.pth
+Timestamp: 2025-04-10 19:47:28.675769
+Success: True
+Duration: 32.04s
+Final Error: 0.0293m
+Notes:
+DR+FC

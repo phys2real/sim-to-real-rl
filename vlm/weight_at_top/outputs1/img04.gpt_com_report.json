@@ -1,0 +1,36 @@
+{
+  "timestamp": "2025-09-03T15:41:08",
+  "image": "images/img04.jpg",
+  "model": "gpt-5-chat-latest",
+  "prompt": "You are estimating the 1D center of mass (COM) of the object in this image.\n\nAxis convention (in object coordinates, not necessarily image coordinates):\n- Left edge of object = -1\n- Right edge of object = +1\n- Midpoint of object = 0\n\nTask:\n1. Use only visual evidence (shape, size, materials).\n2. Output COM as a single float between -1 and +1.\n3. Output an uncertainty estimate sigma (float >= 0).\n4. Provide detailed but precise reasoning.\n\nOutput STRICT JSON in this format only:\n{\n  \"com\": <float>,\n  \"sigma\": <float>,\n  \"reason\": \"<reasoning>\"\n}\n",
+  "N": 10,
+  "estimates_com": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.15,
+    0.25
+  ],
+  "estimates_sigma_reported": [
+    0.1,
+    0.15,
+    0.15,
+    0.1,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.1,
+    0.15
+  ],
+  "mean": 0.24,
+  "std": 0.03162277660168379,
+  "sigma_mean": 0.135,
+  "sigma_std": 0.02415229457698239,
+  "runs_count": 10
+}

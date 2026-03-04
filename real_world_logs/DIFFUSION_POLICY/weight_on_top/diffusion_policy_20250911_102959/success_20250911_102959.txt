@@ -1,0 +1,1 @@
+Episode 22: Success=0 (POS_ERROR>3.0cm), PosError=0.3527m, OrientError=47.1deg, Steps=357, Duration=35.93s, InitialYaw=315.000rad(18048.2deg)

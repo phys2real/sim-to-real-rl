@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower_ep_1300_rew_16462.402.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower/2025-08-19_14-18-52/nn/last_xarm_push_ik_rel_newisaaclab_com_slower_ep_1300_rew_16462.402.pth
+Timestamp: 2025-08-19 17:43:53.577687
+Success: True
+Duration: 23.65s
+Final Position Error: 0.0174m
+Final Orientation Error: 0.12°
+Notes:
+RMA with tblock, weight in middle. phase 2 rma, trained w 300 steps on tensorboard

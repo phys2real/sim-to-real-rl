@@ -1,0 +1,185 @@
+#usda 1.0
+(
+    defaultPrim = "PartStudio1"
+    doc = """Generated from Composed Stage of root layer 
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "PartStudio1" (
+    prepend apiSchemas = ["PhysicsMassAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI"]
+)
+{
+    float physics:mass = 0.15
+
+    def Xform "geometry" (
+        kind = "component"
+    )
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double xformOp:rotateX:unitsResolve = 90
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:scale:unitsResolve = (0.01, 0.01, 0.01)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale", "xformOp:rotateX:unitsResolve", "xformOp:scale:unitsResolve"]
+
+        def Scope "Looks"
+        {
+            def Material "material__615686_0_811765_0_929412_0_000000_0_000000" (
+                displayName = "0.615686_0.811765_0.929412_0.000000_0.000000"
+            )
+            {
+                token outputs:mdl:displacement.connect = </PartStudio1/geometry/Looks/material__615686_0_811765_0_929412_0_000000_0_000000/material__615686_0_811765_0_929412_0_000000_0_000000.outputs:out>
+                token outputs:mdl:surface.connect = </PartStudio1/geometry/Looks/material__615686_0_811765_0_929412_0_000000_0_000000/material__615686_0_811765_0_929412_0_000000_0_000000.outputs:out>
+                token outputs:mdl:volume.connect = </PartStudio1/geometry/Looks/material__615686_0_811765_0_929412_0_000000_0_000000/material__615686_0_811765_0_929412_0_000000_0_000000.outputs:out>
+
+                def Shader "material__615686_0_811765_0_929412_0_000000_0_000000" (
+                    displayName = "0.615686_0.811765_0.929412_0.000000_0.000000"
+                )
+                {
+                    uniform token info:implementationSource = "sourceAsset"
+                    uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                    uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                    color3f inputs:diffuse_color_constant = (0.6157, 0.8118, 0.9294) (
+                        customData = {
+                            float3 default = (1, 1, 1)
+                            dictionary range = {
+                                float3 max = (1, 1, 1)
+                                float3 min = (0, 0, 0)
+                            }
+                        }
+                        displayGroup = "Albedo"
+                        displayName = "Base Color"
+                    )
+                    color3f inputs:emissive_color = (1, 1, 1) (
+                        customData = {
+                            float3 default = (1, 1, 1)
+                            dictionary range = {
+                                float3 max = (1, 1, 1)
+                                float3 min = (0, 0, 0)
+                            }
+                        }
+                        displayGroup = "Emissive"
+                        displayName = "Emissive Color"
+                    )
+                    float inputs:emissive_intensity = 10000 (
+                        customData = {
+                            float default = 10000
+                            dictionary range = {
+                                float max = 100000
+                                float min = 0
+                            }
+                        }
+                        displayGroup = "Emissive"
+                        displayName = "Emissive Intensity"
+                    )
+                    bool inputs:enable_emission = 0 (
+                        customData = {
+                            bool default = 0
+                        }
+                        displayGroup = "Emissive"
+                        displayName = "Enable Emission"
+                    )
+                    bool inputs:enable_opacity = 0 (
+                        customData = {
+                            bool default = 0
+                        }
+                        displayGroup = "Opacity"
+                        displayName = "Enable Opacity"
+                    )
+                    bool inputs:enable_opacity_texture = 0 (
+                        customData = {
+                            bool default = 0
+                        }
+                        displayGroup = "Opacity"
+                        displayName = "Enable Opacity Texture"
+                    )
+                    float inputs:opacity_constant = 1 (
+                        customData = {
+                            float default = 1
+                            dictionary range = {
+                                float max = 1
+                                float min = 0
+                            }
+                        }
+                        displayGroup = "Opacity"
+                        displayName = "Opacity Amount"
+                    )
+                    int inputs:opacity_mode = 1 (
+                        customData = {
+                            int default = 1
+                            dictionary range = {
+                                int max = 3
+                                int min = 0
+                            }
+                        }
+                        displayGroup = "Opacity"
+                        displayName = "Opacity Mono Source"
+                        renderType = "::base::mono_mode"
+                        sdrMetadata = {
+                            string __SDR__enum_value = "mono_average"
+                            string options = "mono_alpha:0|mono_average:1|mono_luminance:2|mono_maximum:3"
+                        }
+                    )
+                    float inputs:opacity_threshold = 0 (
+                        customData = {
+                            float default = 0
+                            dictionary range = {
+                                float max = 1
+                                float min = 0
+                            }
+                        }
+                        displayGroup = "Opacity"
+                        displayName = "Opacity Threshold"
+                    )
+                    float inputs:texture_rotate = 0 (
+                        customData = {
+                            float default = 0
+                            dictionary range = {
+                                float max = 360
+                                float min = 0
+                            }
+                        }
+                        displayGroup = "UV"
+                        displayName = "Texture Rotate"
+                    )
+                    float2 inputs:texture_scale = (1, 1) (
+                        customData = {
+                            float2 default = (1, 1)
+                        }
+                        displayGroup = "UV"
+                        displayName = "Texture Scale"
+                    )
+                    float2 inputs:texture_translate = (0, 0) (
+                        customData = {
+                            float2 default = (0, 0)
+                        }
+                        displayGroup = "UV"
+                        displayName = "Texture Translate"
+                    )
+                    token outputs:out
+                }
+            }
+        }
+
+        def Mesh "mesh" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsMeshCollisionAPI", "PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float3[] extent = [(-0.1, -0.175, 0), (0.1, 0.025, 0.04)]
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [6, 2, 5, 4, 5, 2, 2, 3, 4, 0, 1, 2, 2, 6, 0, 5, 7, 6, 9, 8, 10, 10, 11, 9, 14, 15, 13, 13, 12, 14, 17, 16, 18, 18, 19, 17, 21, 23, 22, 22, 20, 21, 25, 24, 27, 27, 26, 25, 28, 33, 30, 31, 30, 33, 33, 32, 31, 34, 35, 33, 33, 28, 34, 30, 29, 28, 37, 36, 38, 38, 39, 37, 41, 40, 42, 42, 43, 41, 44, 45, 46, 46, 47, 44]
+            rel material:binding = </PartStudio1/geometry/Looks/material__615686_0_811765_0_929412_0_000000_0_000000>
+            normal3f[] normals = [(0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (1, -1.61908e-16, 0), (1, -1.61908e-16, 0), (1, -1.61908e-16, 0), (1, -1.61908e-16, 0), (1, -1.61908e-16, 0), (1, -1.61908e-16, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0)] (
+                interpolation = "faceVarying"
+            )
+            uniform token physics:approximation = "convexDecomposition"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.1, 0.025, 0.04), (-0.1, -0.025, 0.04), (-0.025, -0.025, 0.04), (-0.025, -0.175, 0.04), (0.025, -0.175, 0.04), (0.025, -0.025, 0.04), (0.1, 0.025, 0.04), (0.1, -0.025, 0.04), (0.025, -0.175, 0), (0.025, -0.175, 0.04), (0.025, -0.025, 0), (0.025, -0.025, 0.04), (-0.1, 0.025, 0.04), (-0.1, 0.025, 0), (0.1, 0.025, 0.04), (0.1, 0.025, 0), (-0.025, -0.175, 0), (-0.025, -0.175, 0.04), (0.025, -0.175, 0), (0.025, -0.175, 0.04), (0.1, 0.025, 0.04), (0.1, -0.025, 0.04), (0.1, 0.025, 0), (0.1, -0.025, 0), (0.025, -0.025, 0), (0.025, -0.025, 0.04), (0.1, -0.025, 0.04), (0.1, -0.025, 0), (-0.1, 0.025, 0), (-0.1, -0.025, 0), (-0.025, -0.025, 0), (-0.025, -0.175, 0), (0.025, -0.175, 0), (0.025, -0.025, 0), (0.1, 0.025, 0), (0.1, -0.025, 0), (-0.1, -0.025, 0), (-0.1, -0.025, 0.04), (-0.025, -0.025, 0), (-0.025, -0.025, 0.04), (-0.025, -0.025, 0), (-0.025, -0.025, 0.04), (-0.025, -0.175, 0), (-0.025, -0.175, 0.04), (-0.1, 0.025, 0.04), (-0.1, 0.025, 0), (-0.1, -0.025, 0), (-0.1, -0.025, 0.04)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

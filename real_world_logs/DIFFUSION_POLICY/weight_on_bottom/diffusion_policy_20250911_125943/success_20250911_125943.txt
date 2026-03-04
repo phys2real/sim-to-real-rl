@@ -1,0 +1,2 @@
+Episode 9: Success=0 (MANUAL_FAILURE), PosError=0.0111m, OrientError=2.5deg, Steps=383, Duration=38.54s, InitialYaw=90.000rad(5156.6deg)
+THIS WAS ACTUALLY SUCCESS OOPS

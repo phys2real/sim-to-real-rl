@@ -1,0 +1,36 @@
+{
+  "timestamp": "2025-09-03T15:52:24",
+  "image": "images/img01.jpg",
+  "model": "gpt-5-chat-latest",
+  "prompt": "Here is an image of my object. The left edge is -1, the right edge is +1, and the midpoint is 0 on the left-right axis. Based on the shapes and apparent materials in the image, please estimate the overall center of mass position along this axis. Use the visual evidence to infer relative contributions. Give me a single numerical COM estimate along with an uncertainty estimate (sigma) and explain your reasoning.\n\nOutput STRICT JSON in this format only:\n{\n  \"com\": <float>,\n  \"sigma\": <float>,\n  \"reason\": \"<reasoning>\"\n}\n",
+  "N": 10,
+  "estimates_com": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "estimates_sigma_reported": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "mean": 0.25,
+  "std": 0.0,
+  "sigma_mean": 0.09999999999999999,
+  "sigma_std": 1.4628472785736255e-17,
+  "runs_count": 10
+}

@@ -1,0 +1,440 @@
+❯ python prompt_gpt_for_com.py hammer_images/images1
+Enter OpenAI API key (input hidden): 
+Found 5 images. Processing each with N=5 calls...
+
+
+=== Processing img00.jpg ===
+
+--- Run 3 ---
+Estimate: The mass is dominated by the blue metal head and the two polymer striking faces near the top. The wooden handle (lower density, tapered) contributes substantially less and is spread over the full length, placing its own center near slightly below the geometric middle. Small nails/magnets add only a few percent of the mass and don’t shift the COM much.
+
+Assumptions and rough model:
+- Head assembly ≈ 70–80% of total mass centered near y ≈ +0.90 (very close to the top edge).
+- Wooden handle ≈ 20–30% of total mass centered near y ≈ −0.10 (mid-lower region).
+- Minor hardware (nails) neglected (<3% effect).
+
+Weighted average gives a COM between +0.60 and +0.70; I take the midpoint and assign uncertainty to cover the range and visual-estimation error.
+
+COM: +0.66
+SIGMA: 0.10
+[parsed COM ~ 0.6600]
+
+--- Run 2 ---
+Estimate: The object is a soft‑face mallet with a dense metal head and plastic faces attached to a lower‑density wooden handle. Visually, the handle makes up most of the length, but the head is the densest part; its mass is concentrated near the top, with its centroid roughly a head radius (~2.5 cm) below the top. A reasonable split is head ≈ 65–70% of total mass (steel core + two plastic caps), handle ≈ 28–33%, plus a few steel nails adding a small upward bias (two near the head, three on the handle). Treating the handle as a uniform rod (centroid at mid‑handle) and the head as a point mass near 0.93 of the object length from the bottom, the weighted average places the COM about 0.55–0.60 toward the top. Allowing for uncertainty in head/handle mass ratio and exact geometry yields roughly ±0.14 on the normalized scale.
+
+COM: +0.56
+SIGMA: 0.14
+[parsed COM ~ 0.5600]
+
+--- Run 4 ---
+Estimate rationale:
+- Object is a soft-faced hammer/mallet: a wooden handle (low density), a painted metal head with two polymer striking faces (high density) at the top of the image.
+- Vertical positions (normalized -1 bottom to +1 top):
+  - Handle mass distributed from -1 to just below the head; its centroid ≈ -0.10 (slightly below the picture midpoint because the handle bulges lower down).
+  - Head (metal core + two plastic faces) centered near the top; centroid ≈ +0.85.
+- Relative masses based on materials and visible volumes:
+  - Head ≈ 350–450 g (steel core dominant; polymer faces add some).
+  - Handle ≈ 120–180 g (hickory/wood, long but light).
+- Weighted average over these ranges gives COM ≈ +0.60, with spread ≈ ±0.10; add a bit for positional uncertainty of the head gives σ ≈ 0.12.
+
+COM: +0.60
+SIGMA: 0.12
+[parsed COM ~ 0.6000]
+
+--- Run 5 ---
+Reasoning:
+- The object is a soft-faced hammer/mallet: a wooden handle with a metal (blue) head and two polymer striking faces (red and yellow).
+- Densities: steel ~7.8 g/cc, wood ~0.6–0.8 g/cc, polymers ~1.0–1.2 g/cc. Thus, mass is dominated by the head.
+- Visually, the head occupies only the top ~15% of the length but contains most of the mass (metal core plus two polymer faces). The handle is long but relatively low mass.
+- Approximating masses: head ~70–85% of total; handle ~15–30%.
+- Head centroid lies a few centimeters below the top edge; normalized position ≈ +0.83 to +0.88. Handle centroid sits slightly below the object midpoint, around −0.2 to 0.0.
+- A weighted average with these ranges gives a COM around +0.65 to +0.75. Small nails/pins on the object are negligible to first order.
+
+COM: +0.70
+SIGMA: 0.12
+[parsed COM ~ 0.7000]
+
+--- Run 1 ---
+Estimate based on the image:
+- Object is a soft-face hammer/mallet: dense metal head near the top, long hickory (wood) handle below. A few steel nails add small mass near the head and along the handle.
+- Mass distribution: head (steel core plus fixtures) likely contributes ~70–80% of total mass; handle ~20–30%.
+- Positions along the -1 to +1 axis: head’s mass centroid sits near the junction with the handle, roughly 0.8–0.85 from the bottom; handle’s centroid (tapered but roughly uniform along its length to just under the head) is around -0.15.
+- Weighted average using head:handle mass ratio ≈ 3.5:1 gives COM ≈ 0.62. Variation in actual densities, exact head geometry, and handle taper gives an uncertainty of ~0.1.
+
+COM: 0.62
+SIGMA: 0.10
+[parsed COM ~ 0.6200]
+[Debug] Sigma values: [0.1, 0.14, 0.12, 0.12, 0.1] (count: 5)
+
+================ SUMMARY ================
+Image: img00.jpg
+Parsed 5/5 numeric COM values.
+Mean COM:  0.6280
+Std (σ):   0.0540
+GPT Mean Uncertainty: 0.1160
+GPT Std Uncertainty:  0.0167
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img00.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img00.gpt_com_runs.jsonl
+
+=== Processing img01.jpg ===
+
+--- Run 1 ---
+Reasoning:
+- The object is a soft‑faced hammer/mallet: a dense metal head with two polymer striking faces, on a long wooden handle.
+- Along the up‑down axis, the head occupies roughly the top ~17% of the length; its centroid is near the center of that segment, at y ≈ +0.83 (normalized).
+- The wooden handle (low density) fills ~83% of the length with a slightly flared bottom; its centroid is slightly below the object midpoint, around y ≈ −0.20 (normalized).
+- Likely mass partition from materials/volume: head ≈ 65–70% of total, handle ≈ 30–35%.
+- Weighted average using 68% at +0.83 and 32% at −0.20 gives y ≈ 0.50. Reasonable variations in these fractions shift the result by about ±0.15.
+
+COM: +0.50
+SIGMA: 0.15
+[parsed COM ~ 0.5000]
+
+--- Run 4 ---
+Estimate reasoning:
+- The object is a soft-face mallet: dense metal head with two polymer faces at the very top and a long wooden handle below.
+- Along the up-down axis, the head’s vertical thickness is about 15–18% of the total length, so its centroid lies near y ≈ +0.85 (top is +1).
+- The wooden handle occupies ~82–85% of the length, fairly uniform density, slightly thicker at the bottom, so its centroid lies near y ≈ −0.12 to −0.18; I’ll use −0.15.
+- Mass distribution: metal head + polymer faces dominate. Visual proportions and materials suggest 70–80% of the mass in the head; I’ll use 75% ±5%.
+
+COM calculation (weighted average):
+y ≈ 0.75*(+0.85) + 0.25*(−0.15) ≈ +0.60.
+
+Uncertainty:
+Varying head thickness (13–18%), head mass fraction (70–80%), and handle centroid (−0.10 to −0.20) yields y in roughly +0.50 to +0.70. I take σ ≈ 0.10–0.12.
+
+COM: +0.60
+SIGMA: 0.12
+[parsed COM ~ 0.6000]
+
+--- Run 5 ---
+Reasoning:
+- The object is a soft‑faced mallet: a dense painted metal head with two polymer faces at the top, and a long wooden handle below.
+- Materials: wood (≈0.6–0.8 g/cc) for the handle vs metal head (steel/cast ≈7–8 g/cc) plus polymer faces (≈1.1 g/cc). Despite the head’s smaller volume, its density makes it the dominant mass.
+- Geometry along the up‑down axis: the head’s center sits very near the top of the overall length (about 0.88–0.90 on the normalized scale). The handle’s mass center is near the object’s midpoint (around 0 to slightly negative).
+- A plausible mass split from the visual evidence is roughly 65–75% in the head and 25–35% in the handle. Taking the head centroid ≈ +0.88 and the handle centroid ≈ 0.0, the combined COM ≈ 0.88 × (0.70) ≈ +0.62.
+- Uncertainty accounts for unknown exact materials (steel vs aluminum), wall thickness of the head, and handle wood density and taper.
+
+COM: +0.62
+SIGMA: 0.12
+[parsed COM ~ 0.6200]
+
+--- Run 2 ---
+Estimate reasoning:
+- The object is a soft-face hammer/mallet: a dense metal head with two polymer faces on a wooden handle.
+- Mass distribution is strongly top-heavy. Visual cues: compact metal head, small volume but high density; long wooden handle with much larger volume but far lower density.
+- Approximate mass fractions from materials: head ~70% (metal core + polymer faces), handle ~30% (wood).
+- Vertical centroids:
+  - Head centroid lies very near the top of the object, about y ≈ +0.95 (top edge is +1).
+  - Handle runs from -1 up to just under the head (~+0.75), so its centroid is roughly the midpoint of that span, y ≈ (-1 + 0.75)/2 ≈ -0.125.
+- Weighted average: y_COM ≈ 0.70*(+0.95) + 0.30*(-0.125) ≈ +0.63.
+- Uncertainty reflects plausible variation in head/handle mass ratio (60–80%), exact centroid placements, and unknown internal hardware: σ ≈ 0.10.
+
+COM: 0.63
+SIGMA: 0.10
+[parsed COM ~ 0.6300]
+
+--- Run 3 ---
+Estimate reasoning:
+- The object is a soft-faced mallet: dense painted steel head with two plastic faces at the very top, and a long hickory handle below.
+- Mass distribution: steel head dominates; wood handle is much lighter and roughly uniform along its length.
+- Approximate model:
+  - Head mass fraction ≈ 0.7 (steel core + two plastic faces) located near y ≈ +0.9.
+  - Handle mass fraction ≈ 0.3, uniformly from y ≈ −1 to about +0.7, so its centroid ≈ −0.15.
+- Weighted centroid: y_COM ≈ 0.7*(+0.9) + 0.3*(−0.15) ≈ +0.59.
+- Uncertainty reflects plausible variation in head/handle masses, exact attachment geometry, and material densities.
+
+COM: +0.60
+SIGMA: 0.15
+[parsed COM ~ 0.6000]
+[Debug] Sigma values: [0.15, 0.12, 0.12, 0.1, 0.15] (count: 5)
+
+================ SUMMARY ================
+Image: img01.jpg
+Parsed 5/5 numeric COM values.
+Mean COM:  0.5900
+Std (σ):   0.0520
+GPT Mean Uncertainty: 0.1280
+GPT Std Uncertainty:  0.0217
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img01.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img01.gpt_com_runs.jsonl
+
+=== Processing img02.jpg ===
+
+--- Run 2 ---
+Estimate reasoning:
+- The object is a soft‑faced mallet: a dense metal head at the top with two polymer striking faces, and a long wooden handle below.
+- Along the -1 (bottom) to +1 (top) axis, the head occupies roughly +0.66 to +0.97, so the head’s vertical centroid is near +0.82.
+- The wooden handle spans from about +0.66 down to nearly -1 and is thicker near the bottom, so its centroid is slightly below the handle’s mid-span, about -0.22.
+- Materials: steel head (high density) dominates mass; polymer faces are modest; wood handle is comparatively light. A reasonable mass split from the visual cue is ~75% head, 25% handle.
+- Weighted COM ≈ 0.75*(+0.82) + 0.25*(-0.22) ≈ +0.56.
+
+Uncertainty reflects possible variation in head/handle mass ratio, exact head thickness, and handle shape (±0.10 covers ~70–80% head fraction and centroid placement shifts).
+
+COM: +0.56
+SIGMA: 0.10
+[parsed COM ~ 0.5600]
+
+--- Run 1 ---
+Estimate reasoning:
+- Object is a soft-face mallet: dense metal head (blue) with two polymer faces (red/yellow) and a long wooden handle.
+- Mass concentration: head (steel core + plastic faces) is much denser than the handle. Visually, head likely carries about 65–75% of total mass; handle 25–35%.
+- Positioning on the given axis: 
+  - Head’s centroid lies very near the top, roughly y ≈ +0.92 to +0.96.
+  - Handle mass is spread from the bottom to just below the head, with a bulged butt; its centroid is below the geometric midpoint, about y ≈ −0.2 (±0.1).
+- Weighted average using head fraction ~0.7 gives COM ≈ 0.7*(+0.94) + 0.3*(−0.2) ≈ +0.60.
+- Uncertainty reflects plausible variation in head fraction (0.6–0.8), exact centroid placements, and unknown materials → about ±0.10.
+
+COM: +0.60
+SIGMA: 0.10
+[parsed COM ~ 0.6000]
+
+--- Run 4 ---
+Estimate and reasoning:
+- Object appears to be a soft-faced mallet/hammer: dense steel head (blue) with two polymer faces (red/yellow) and a long wooden handle.
+- Geometry from the image: the head occupies roughly the top 18–22% of the total length. That puts the head’s vertical center at about y ≈ +0.80 to +0.85 (using -1 bottom, +1 top). I’ll use y_head ≈ +0.81.
+- Handle is most of the length, light wood, flared at the butt; its center of mass is somewhat below the geometric midpoint of the handle span, around y_handle ≈ +0.35 to +0.40. I’ll use y_handle ≈ +0.38.
+- Materials/mass balance: steel+polymer head dominates. A reasonable range is 70–90% of the total mass in the head (typical small mallet: ~400–700 g head; ~80–150 g handle). I’ll use 80% ±10% in the head.
+- Weighted average: y_COM ≈ (0.8)(0.81) + (0.2)(0.38) ≈ 0.60. Varying the head mass fraction 0.7–0.9 and small geometry uncertainties shifts the result roughly 0.50–0.72.
+
+Therefore the overall center of mass is just below the head, near the head-handle junction.
+
+COM: +0.62
+SIGMA: 0.11
+[parsed COM ~ 0.6200]
+
+--- Run 5 ---
+Estimate reasoning:
+- Object is a soft-face mallet: dense painted metal head with two polymer striking faces, and a long wooden handle.
+- Densities (approx.): steel ~7.8 g/cc, polymers ~1–1.2 g/cc, hardwood ~0.6–0.9 g/cc. Thus the compact head dominates mass despite similar external volumes to portions of the handle.
+- Geometry from the photo: overall length is much greater than head thickness. The head’s centroid sits just below the very top (~1–1.5 in from the top edge). The handle’s centroid is near the geometric center of the handle, slightly below the object midpoint.
+- A plausible mass split is roughly 70–80% in the head (steel core + polymer faces + hardware) and 20–30% in the handle (wood + small fasteners).
+- Using positions y_head ≈ +0.85 and y_handle ≈ −0.05, and weights 0.75 and 0.25 gives y_COM ≈ 0.75·0.85 + 0.25·(−0.05) ≈ +0.62.
+- Uncertainty accounts for unknown exact materials (e.g., zinc vs steel head), handle density and taper, and head geometry: ±0.1–0.15 on the −1…+1 scale.
+
+COM: +0.62
+SIGMA: 0.12
+[parsed COM ~ 0.6200]
+
+--- Run 3 ---
+Reasoning:
+- The object is a dual-faced mallet: a dense steel head (blue core) with two polymer striking faces (red/yellow) and a long wooden handle.
+- Along the up-down axis, the head occupies only the top ~12–15% of the length. The bottom of the head sits around y ≈ +0.86, so:
+  - Handle centroid ≈ average of −1 and +0.86 ≈ −0.07.
+  - Head centroid ≈ average of +0.86 and +1 ≈ +0.93.
+- Mass estimates from materials/volumes:
+  - Head: mainly steel core plus two polymer faces → roughly 70–80% of total mass.
+  - Handle: wood, long but low density → roughly 20–30% of mass.
+- Using a head:handle mass ratio of about 3:1 (±1), the weighted centroid is:
+  y_COM ≈ (3·0.93 + 1·(−0.07)) / 4 ≈ 0.69.
+- Variation in the head fraction (2–4:1) and geometry gives an uncertainty of about ±0.10–0.12.
+
+COM: +0.70
+SIGMA: 0.12
+[parsed COM ~ 0.7000]
+[Debug] Sigma values: [0.1, 0.1, 0.11, 0.12, 0.12] (count: 5)
+
+================ SUMMARY ================
+Image: img02.jpg
+Parsed 5/5 numeric COM values.
+Mean COM:  0.6200
+Std (σ):   0.0510
+GPT Mean Uncertainty: 0.1100
+GPT Std Uncertainty:  0.0100
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img02.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img02.gpt_com_runs.jsonl
+
+=== Processing img03.jpg ===
+
+--- Run 4 ---
+Estimate reasoning:
+- The object is a soft-faced hammer: long wooden handle (low density ~0.6–0.8 g/cm³) and a compact metal head with plastic striking faces (metal ~7–8 g/cm³; plastic ~1–1.2 g/cm³).
+- Visual volume: the handle is most of the length but slender; the head is short along the axis but bulky and dense. The bottom knob of the handle adds a little weight low.
+- Approximate component centroids along the normalized axis:
+  - Head COM near the top at about +0.93 (center of the blue metal block between the two faces).
+  - Handle COM slightly below the object’s midpoint due to the flared butt, about −0.10.
+- Plausible mass split (head heavier): head ~60–80% of total mass. Using 70% as a nominal value:
+  - Overall COM ≈ 0.70*(+0.93) + 0.30*(−0.10) ≈ +0.62.
+- Uncertainty driven mostly by the head/handle mass ratio; with 60–80% head fraction and small uncertainty in component centroids, σ ≈ 0.12.
+
+COM: +0.62
+SIGMA: 0.12
+[parsed COM ~ 0.6200]
+
+--- Run 3 ---
+Estimate and reasoning:
+- The object is a soft-face mallet: a dense, steel core head (blue) with two polymer striking faces (red/yellow) mounted on a wooden handle.
+- Mass distribution: the head is much denser than the handle. A reasonable split is head ≈70% ±10% of total mass, handle ≈30% ±10%.
+- Geometry along the up-down axis (-1 bottom, +1 top): the head’s vertical thickness is about 1/6 of the total length, putting the head’s centroid near +0.92. The handle runs from -1 to about +0.83, so its centroid is near (-1 + 0.83)/2 ≈ -0.08.
+- Small attachments (round caps/magnets) are negligible relative to the head.
+
+Weighted COM ≈ 0.30*(−0.08) + 0.70*(+0.92) ≈ +0.62.
+Uncertainty dominated by head/handle mass fraction and exact head thickness; varying head fraction 0.6–0.8 and head centroid 0.90–0.93 gives COM ≈ 0.50–0.74.
+
+COM: +0.62
+SIGMA: 0.12
+[parsed COM ~ 0.6200]
+
+--- Run 2 ---
+Estimate reasoning:
+- The object is a soft-face hammer: a dense steel head (blue) with two polymer faces (red/yellow) on a long wooden handle.
+- Material densities: steel >> polymers ≈ wood. Most mass sits in the head.
+- Geometry: the head occupies roughly the top 10–15% of the length; the handle is much longer but lower density and thickest near the butt, so its own COM sits slightly below the handle’s midpoint.
+- Approximations from the image:
+  - Head contributes ~70–80% of total mass; place its COM at y ≈ +0.95 (near the top).
+  - Handle contributes ~20–30%; place its COM at y ≈ −0.12 (below overall midline).
+- Weighted average (e.g., 75% at +0.95 and 25% at −0.12) gives y_COM ≈ 0.68.
+- Uncertainty reflects unknown exact masses, face materials, and small geometric errors.
+
+COM: 0.68
+SIGMA: 0.12
+[parsed COM ~ 0.6800]
+
+--- Run 5 ---
+The object appears to be a soft-faced mallet: a dense steel head (blue) with two polymer faces (red/yellow) mounted on a wooden handle. Steel’s density (~7.8 g/cc) is far higher than wood (~0.6–0.8 g/cc) and polymer (~1–1.2 g/cc), so most mass is concentrated near the head.
+
+Visual cues:
+- The head occupies only a small fraction of the length near the very top, so its center sits close to the +1 end (about 0.90–0.92 on the axis).
+- The wooden handle spans most of the length, with a slightly thicker butt; its mass centroid is slightly below the overall midpoint (about −0.2 on the axis).
+- Small pins appear in the image but contribute negligibly.
+
+Simple two-lump estimate:
+- Mass fraction head ≈ 0.8, handle ≈ 0.2
+- y_head ≈ +0.91, y_handle ≈ −0.20
+- y_COM ≈ 0.8*0.91 + 0.2*(−0.20) ≈ +0.69
+
+Uncertainty is driven by the unknown exact head mass and handle wood density; varying the head fraction 0.7–0.85 and plausible centroid positions shifts the result by roughly ±0.1.
+
+COM: +0.69
+SIGMA: 0.10
+[parsed COM ~ 0.6900]
+
+--- Run 1 ---
+Estimate: The object is a soft-faced hammer. The blue head appears to be steel (high density) with two polymer faces (moderate density), mounted on a long wooden handle (low density, though slightly thicker at the bottom). Visually, the handle accounts for most of the volume but little of the mass; the steel portion of the head likely dominates the mass.
+
+Approximate model:
+- Mass split (visual/materials): head ~60–70%, handle ~30–40%.
+- Positions along the -1…+1 axis (bottom to top):
+  - Handle COM ≈ slightly below its midpoint → about 0.40–0.45 of the height → normalized ≈ -0.20 to -0.10; taking 0.40 of height → normalized -0.20.
+  - Head COM ≈ near the head’s centerline, about one face-radius below the very top → ~0.93–0.95 of the height → normalized ≈ +0.86 to +0.90; take +0.88.
+
+Weighted average (e.g., 65% at +0.88 and 35% at -0.20) gives COM ≈ +0.52. Allowing for uncertainty in densities (steel vs. faces vs. wood) and exact geometry, a reasonable sigma is about ±0.10.
+
+COM: +0.52
+SIGMA: 0.10
+[parsed COM ~ 0.5200]
+[Debug] Sigma values: [0.12, 0.12, 0.12, 0.1, 0.1] (count: 5)
+
+================ SUMMARY ================
+Image: img03.jpg
+Parsed 5/5 numeric COM values.
+Mean COM:  0.6260
+Std (σ):   0.0677
+GPT Mean Uncertainty: 0.1120
+GPT Std Uncertainty:  0.0110
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img03.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img03.gpt_com_runs.jsonl
+
+=== Processing img04.jpg ===
+
+--- Run 4 ---
+Estimate reasoning:
+- The object is a soft-faced mallet: dense steel head with two polymer faces at the top of the image; long wooden handle occupies most of the vertical span and is much less dense.
+- Approximate mass split (by materials/volume): head ~60–70% of total mass; handle ~30–40%.
+- Vertical locations (on the -1 to +1 axis): head center ~+0.75 to +0.80; handle mass centroid slightly below the image midpoint due to thicker butt, ~−0.30.
+- Weighted average example: 0.65*(+0.78) + 0.35*(−0.30) ≈ +0.40.
+
+Uncertainty accounts for unknown exact densities, head fill, and slight perspective.
+
+COM: +0.40
+SIGMA: 0.15
+[parsed COM ~ 0.4000]
+
+--- Run 1 ---
+Estimate reasoning:
+- Object is a soft-faced mallet: wood handle (low density), painted metal head core (high density) with two polymer faces (moderate density). Small pins are negligible.
+- Vertically, the head sits high in the frame (center of head ≈ +0.8). The handle spans from about +0.55 at the neck to about −0.95 at the butt, so the handle’s centroid is around −0.2 (slightly lower because the butt is thicker).
+- Mass fraction by material/volume: head (metal core + polymer faces) visually contributes more than the handle; estimate ≈ 60–70% of total mass.
+- Weighted average: y_COM ≈ 0.65×(+0.8) + 0.35×(−0.2) ≈ +0.45.
+- Uncertainty reflects unknown wall thicknesses, exact densities, perspective/foreshortening, and my rough centroid placements.
+
+COM: +0.45
+SIGMA: 0.18
+[parsed COM ~ 0.4500]
+
+--- Run 5 ---
+Estimate reasoning:
+- The object is a soft-face hammer/mallet: long wooden handle (low density) and a compact metal head with plastic striking faces (high density).
+- Along the up-down axis: the handle spans from -1 up to roughly +0.78 where it meets the head; the head then extends to +1.
+- Approximate component centers along the axis:
+  - Handle COM ≈ midpoint of its span ≈ (-1 + 0.78)/2 ≈ -0.11.
+  - Head COM ≈ near the steel core between the two plastic faces, slightly below the very top face ≈ +0.90.
+- Mass fractions (typical for such tools): head ≈ 70% ±10%, handle ≈ 30% ±10%. Small pegs on the handle are minor contributors.
+- Weighted average: 0.70*(+0.90) + 0.30*(-0.11) ≈ +0.60.
+- Uncertainty from plausible ranges in mass fraction and COM locations propagates to about ±0.12.
+
+COM: +0.60
+SIGMA: 0.12
+[parsed COM ~ 0.6000]
+
+--- Run 2 ---
+Estimate reasoning:
+- Object appears to be a soft‑faced mallet: dense metal head (blue body) with two polymer faces (yellow/red) at the top; wooden handle below; several small metal/rubber posts (two near the head, three along the handle).
+- Mass distribution: head (steel core + faces) likely 60–70% of total; handle (wood) ~25–35%; small posts a few percent.
+- Along the up‑down axis, the head’s center lies close to the top (≈ +0.8), the handle’s center is below midline (≈ −0.2), and the small posts add a slight upward bias (two at the very top, three spread lower).
+- A weighted average with these plausible fractions places the overall COM clearly above the midpoint but not extremely near the top.
+
+COM: +0.48
+SIGMA: 0.18
+[parsed COM ~ 0.4800]
+
+--- Run 3 ---
+Estimate rationale:
+- The object is a soft-faced mallet: a dense steel head (blue core) with two polymer faces (yellow/red) attached to a lighter wooden handle.
+- Mass is strongly concentrated near the head; the handle is long but lower density. The head occupies only the top ~10–15% of the height, but likely carries roughly 60–70% of the mass. The handle’s COM is a bit above its midpoint due to thicker wood near the head; the head’s COM sits just below the top edge.
+- A simple weighted model (head ~65% of total mass centered at ~0.90 of height; handle ~35% centered at ~0.55) yields a normalized COM ≈ +0.56. Small fasteners/pegs on the handle are minor and don’t shift it appreciably.
+
+COM: +0.56
+SIGMA: 0.12
+[parsed COM ~ 0.5600]
+[Debug] Sigma values: [0.15, 0.18, 0.12, 0.18, 0.12] (count: 5)
+
+================ SUMMARY ================
+Image: img04.jpg
+Parsed 5/5 numeric COM values.
+Mean COM:  0.4980
+Std (σ):   0.0814
+GPT Mean Uncertainty: 0.1500
+GPT Std Uncertainty:  0.0300
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img04.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img04.gpt_com_runs.jsonl
+Saved prompt to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/prompt_used.txt
+
+Saved overall summary to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/gpt_com_summary.json
+Saved CSV summary to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/gpt_com_summary.csv
+Saved aggregate analysis to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/aggregate_analysis.txt
+
+==================================================
+QUICK SUMMARY (ALL INDIVIDUAL ESTIMATES):
+Aggregate Mean COM: 0.592
+Aggregate Std COM: 0.076
+GPT Mean Uncertainty: 0.123
+GPT Std Uncertainty: 0.023
+Total Estimates: 25
+
+UNCERTAINTY DECOMPOSITION:
+Aleatoric Uncertainty: 0.123
+Epistemic Uncertainty: 0.076
+Total Combined Uncertainty: 0.145
+==================================================
+ ~/Workspace/sim-to-real-rl/vlm  main ● ?                                          ✔  6m 3s  ros2 Py 

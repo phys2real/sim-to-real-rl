@@ -1,0 +1,12 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower5_phase15_ep_1000_rew_8223.965.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5_phase15/2025-09-29_23-20-55/nn/last_xarm_push_ik_rel_newisaaclab_com_slower5_phase15_ep_1000_rew_8223.965.pth
+Model Config: rma_phase1
+T-Block Initial Yaw Angle: 0.0°
+COM Value (theta_vlm): -0.2000
+Timestamp: 2025-09-30 14:34:41.443944
+Success: False
+Duration: 33.08s
+Final Position Error: 0.1982m
+Final Orientation Error: 18.40°
+Notes:
+THIS IS ACTUALLY NOT PHASE 1 MODEL IT'S PHASE 1.5, trained w sigma 0.05 (or 0.5cm)

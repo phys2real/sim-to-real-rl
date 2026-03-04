@@ -1,0 +1,1 @@
+Episode 18: Success=1, PosError=0.0104m, OrientError=1.4deg, Steps=420, Duration=42.27s, InitialYaw=270.000rad(15469.9deg)

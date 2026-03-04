@@ -1,0 +1,1 @@
+Episode 8: Success=0 (POS_ERROR>3.0cm), PosError=0.4053m, OrientError=87.2deg, Steps=207, Duration=20.79s, InitialYaw=90.000rad(5156.6deg)

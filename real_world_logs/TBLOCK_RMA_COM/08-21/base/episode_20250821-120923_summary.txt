@@ -1,0 +1,11 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower1_ep_2000_rew_15327.965.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower1/2025-08-20_18-06-12/nn/last_xarm_push_ik_rel_newisaaclab_com_slower1_ep_2000_rew_15327.965.pth
+Timestamp: 2025-08-21 12:09:23.215457
+Success: True
+Duration: 30.73s
+Final Position Error: 0.0205m
+Final Orientation Error: 0.08°
+Notes:
+oh yay, i got it to be successful in real world with com at top, i had to increase the range of the weight location between -0.13 to 0.13 instead of -0.1 to 0.1 which is not realistic since that is beyond the tblock length. 
+also the policy took 8 hrs to train, idk i should figure out how to make it faster or see if an earlier checkpoint also works.
+phase 1 rma

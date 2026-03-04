@@ -1,0 +1,1 @@
+Episode 1: Success=0 (POS_ERROR>3.0cm), PosError=0.2312m, OrientError=10.8deg, Steps=305, Duration=30.67s, InitialYaw=0.000rad(0.0deg)

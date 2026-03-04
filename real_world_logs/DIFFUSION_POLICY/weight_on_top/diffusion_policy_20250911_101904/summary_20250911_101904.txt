@@ -1,0 +1,8 @@
+Diffusion Policy Evaluation Summary
+===================================
+Total Episodes: 1
+Successful Episodes: 0
+Success Rate: 0.00%
+Initial Yaw: 135.000 radians (7734.9 degrees)
+Log Directory: real_world_logs/diffusion_policy_20250911_101904
+Timestamp: 2025-09-11 10:19:32.629902

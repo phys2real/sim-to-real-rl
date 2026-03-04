@@ -1,0 +1,8 @@
+Policy: last_xarm_push_ik_rel_rma_ep_3000_rew_1629.0856.pth
+Timestamp: 2025-06-30 16:34:32.204044
+Success: True
+Duration: 56.78s
+Final Position Error: 0.0067m
+Final Orientation Error: 2.56°
+Notes:
+RMA with tblock, plastic

@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pyrealsense2
+grounded-sam
+gymnasium
+rclpy
+torch
+torchvision
+torchaudio

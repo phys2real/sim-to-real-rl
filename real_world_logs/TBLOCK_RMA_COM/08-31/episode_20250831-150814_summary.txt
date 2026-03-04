@@ -1,0 +1,9 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_550_rew_19399.207.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5/2025-08-31_00-21-26/nn/last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_550_rew_19399.207.pth
+Timestamp: 2025-08-31 15:08:14.701600
+Success: True
+Duration: 35.78s
+Final Position Error: 0.0203m
+Final Orientation Error: 1.32°
+Notes:
+RMA phase 1 oracle tblock, weight at top, block at 0deg, com_value = 0.06059 * 10

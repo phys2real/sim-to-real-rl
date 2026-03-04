@@ -1,0 +1,83 @@
+
+Here is an image of my object. 
+The object's left edge is -1, the right edge is +1, and the midpoint is 0 along the left-right axis. 
+The red line is the midpoint (0) of the object and the left-right axis.
+
+Estimate where the center of mass (COM) lies along this axis using only visual information. 
+
+Consider how the geometry and the **distribution of material volume** along this axis influence the COM. 
+Focus on how much material is present at different positions along the axis, not just where the edges are. 
+
+Explain your reasoning and include uncertainty in your interpretation. 
+Return a numerical COM estimate and an uncertainty value (sigma). 
+
+End with exactly this format:
+COM: <estimate between -1 and +1>
+SIGMA: <uncertainty>
+
+
+
+
+❯ python prompt_gpt_for_com.py images_red
+Enter OpenAI API key (input hidden): 
+Found 1 images. Processing each with N=3 calls...
+
+
+=== Processing img00.jpg ===
+
+--- Run 2 ---
+Reasoning:
+- The green body is roughly a uniform-thickness horizontal bar spanning the full width, which by itself would center near x = 0.
+- On the right, two vertical lobes (top and bottom) add extra volume located well to the right of the midpoint (their centroids look around x ≈ +0.6 to +0.8), pulling the COM rightward.
+- A dense-looking metal block sits very near the far-right edge (≈ +0.9), likely adding a disproportionately large mass on the right compared with the printed plastic and small posts.
+- The four small posts appear light and roughly balanced left/right, so they contribute little to the shift.
+
+Net effect: modest right shift from the added right lobes, plus a further right shift from the metal block. Visually, this places the COM a noticeable but not extreme distance to the right of the red line.
+
+Uncertainty: moderate, due to unknown infill/density of the printed body and the density and exact mass of the metal block.
+
+COM: 0.32
+SIGMA: 0.12
+[parsed COM ~ 0.3200]
+
+--- Run 1 ---
+Estimate and reasoning:
+- Geometry: A long horizontal bar spans the full width. At the right end there’s a vertical bar that extends both up and down, creating a “+” shape on the rightmost one bar-thickness of length. That means the cross‑sectional area (hence mass per x) is about 3× larger in the last ~one bar-thickness near the right edge than in the rest of the object.
+- If the object were uniform material, that added 2× area in the rightmost segment shifts the centroid right. Approximating total length ≈ 5 bar-thicknesses and the right “+” zone width ≈ 1 bar-thickness gives a geometric COM ≈ +0.23 relative to the center.
+- Added masses: There is a rectangular metal piece located essentially at the extreme right; it’s likely much denser than the printed plastic (low infill). Even with small plan area, its higher density puts a significant fraction of weight at x ≈ +0.95. Also, there are more small knobs on the right than the left; they likely add a minor rightward bias.
+- Combining the geometric shift (+0.23) with a plausible 20–60% additional mass fraction near x ≈ +0.9 from the metal and hardware yields a COM around +0.4 to +0.55.
+- Uncertainty sources: unknown infill/density, exact metal mass, perspective foreshortening, and exact proportions of the right “+” zone.
+
+COM: +0.46
+SIGMA: 0.15
+[parsed COM ~ 0.4600]
+
+--- Run 3 ---
+Estimate reasoning:
+- The green body is like a horizontal bar spanning the full width (would center at 0) plus a vertical bar at the far right that adds extra volume only on the right.
+- The vertical bar’s x-center is near the right edge (≈0.9–0.92). Its height is roughly 3.2–3.6 times the bar thickness, so the extra area beyond the horizontal band is about 1.1–1.3 times the horizontal bar’s area. That alone would place the plastic body’s COM around 0.45–0.52.
+- Small pegs are negligible.
+- The metal block on the top-right is dense and very near the right edge (x≈0.98). If it’s roughly 20–40% of the plastic mass, it shifts the COM to about 0.50–0.64.
+
+Given these visual estimates, I place the COM moderately right of the red line with notable uncertainty due to unknown internal infill and metal mass.
+
+COM: +0.58
+SIGMA: 0.12
+[parsed COM ~ 0.5800]
+[Debug] Sigma values: [0.12, 0.15, 0.12] (count: 3)
+
+================ SUMMARY ================
+Image: img00.jpg
+Parsed 3/3 numeric COM values.
+Mean COM:  0.4533
+Std (σ):   0.1301
+GPT Mean Uncertainty: 0.1300
+GPT Std Uncertainty:  0.0173
+=========================================
+
+Saved detailed report to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img00.gpt_com_report.json
+Saved per-run raw log to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/img00.gpt_com_runs.jsonl
+Saved prompt to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/prompt_used.txt
+
+Saved overall summary to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/gpt_com_summary.json
+Saved CSV summary to: /home/maggiewang/Workspace/sim-to-real-rl/vlm/outputs/gpt_com_summary.csv

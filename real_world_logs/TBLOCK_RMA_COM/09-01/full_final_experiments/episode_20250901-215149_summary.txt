@@ -1,0 +1,11 @@
+Policy: last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_1200_rew_19227.09.pth
+Full policy path: /home/maggiewang/Workspace/isaaclab-phys2real/logs/rl_games/xarm_push_ik_rel_newisaaclab_com_slower5/2025-08-31_00-20-30/nn/last_xarm_push_ik_rel_newisaaclab_com_slower5_ep_1200_rew_19227.09.pth
+Model Config: domain_randomization
+T-Block Initial Yaw Angle: 45.0°
+Timestamp: 2025-09-01 21:51:49.192277
+Success: True
+Duration: 39.31s
+Final Position Error: 0.0251m
+Final Orientation Error: 1.54°
+Notes:
+weight at top
